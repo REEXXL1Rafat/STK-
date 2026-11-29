@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Sun 29 Nov 2026
+Expected today: about 598 fire detections. Most in Gwalior, Jabalpur, Satna, Shivpuri.
+
+Team 1
+  1. near Richharikalan, Gwalior · risk 88% · https://maps.google.com/?q=25.8250,78.0250
+  2. near Maina, Gwalior · risk 81% · https://maps.google.com/?q=25.9250,78.0250
+  3. near Kerua, Gwalior · risk 86% · https://maps.google.com/?q=25.7250,78.0750
+  4. near Dhigwas, Shivpuri · risk 64% · https://maps.google.com/?q=25.7250,77.9750
+Team 2
+  1. near Samaya, Gwalior · risk 92% · https://maps.google.com/?q=25.9250,78.2250
+  2. near Bagwai, Gwalior · risk 78% · https://maps.google.com/?q=25.8250,78.1750
+  3. near Bhaisnari, Gwalior · risk 68% · https://maps.google.com/?q=25.8250,78.2750
+  4. near Dhihala, Shivpuri · risk 64% · https://maps.google.com/?q=25.6750,78.1750
+Team 3
+  1. near Bhori, Gwalior · risk 92% · https://maps.google.com/?q=25.9750,78.1250
+  2. near Chiruli, Gwalior · risk 62% · https://maps.google.com/?q=25.9750,78.3250
+  3. near Sad, Shivpuri · risk 79% · https://maps.google.com/?q=25.6250,78.2750
+  4. Satna · risk 66% · https://maps.google.com/?q=24.6750,81.0250
+Team 4
+  1. near Sukha Bharatpur, Jabalpur · risk 85% · https://maps.google.com/?q=23.2750,79.7750
+  2. near Mohas, Jabalpur · risk 73% · https://maps.google.com/?q=23.2750,79.8750
+  3. near Medical College S.O (Jabalpur), Jabalpur · risk 57% · https://maps.google.com/?q=23.1750,79.8750
+  4. near Nichi, Jabalpur · risk 76% · https://maps.google.com/?q=23.1750,79.7750
+Team 5
+  1. near Nunji, Jabalpur · risk 81% · https://maps.google.com/?q=23.4250,80.1750
+  2. near Darshni, Jabalpur · risk 80% · https://maps.google.com/?q=23.4750,80.0750
+  3. near Khitola, Jabalpur · risk 70% · https://maps.google.com/?q=23.5250,79.9750
+  4. near Khirhani, Jabalpur · risk 74% · https://maps.google.com/?q=23.3250,79.9750
+
+These 20 stops cover about 34% of today's expected fires.
+
+Next days: tomorrow about 469 detections; day after about 446 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Gwalior, Jabalpur, Satna, Shivpuri
+टीम 1: Richharikalan (88%) → Maina (81%) → Kerua (86%) → Dhigwas (64%)
+टीम 2: Samaya (92%) → Bagwai (78%) → Bhaisnari (68%) → Dhihala (64%)
+टीम 3: Bhori (92%) → Chiruli (62%) → Sad (79%) → Satna (66%)
+टीम 4: Sukha Bharatpur (85%) → Mohas (73%) → Medical College S.O (Jabalpur) (57%) → Nichi (76%)
+टीम 5: Nunji (81%) → Darshni (80%) → Khitola (70%) → Khirhani (74%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

@@ -1,33 +1,33 @@
 {
  "validated_on": 2024,
  "base": {
-  "catch@50": 0.13006889820098877,
-  "avg_precision": 0.286833604784395
+  "catch@50": 0.13323159515857697,
+  "avg_precision": 0.2901067872222039
  },
  "tried": {
   "festival": {
-   "catch@50": 0.13395293056964874,
-   "avg_precision": 0.2928783213470985,
+   "catch@50": 0.13263040781021118,
+   "avg_precision": 0.2918027957226298,
    "kept": false
   },
   "noaa21": {
-   "catch@50": 0.1333055943250656,
-   "avg_precision": 0.289027488479764,
+   "catch@50": 0.13517388701438904,
+   "avg_precision": 0.2939472496405327,
    "kept": false
   },
   "intensity": {
-   "catch@50": 0.13187219202518463,
-   "avg_precision": 0.2886761026885745,
+   "catch@50": 0.12953199446201324,
+   "avg_precision": 0.2902998381151801,
    "kept": false
   },
   "modis": {
-   "catch@50": 0.1317797154188156,
-   "avg_precision": 0.2893861127608831,
+   "catch@50": 0.13374029099941254,
+   "avg_precision": 0.2914387899520614,
    "kept": false
   },
   "wind_dir": {
-   "catch@50": 0.13302816450595856,
-   "avg_precision": 0.2911547922105516,
+   "catch@50": 0.13318535685539246,
+   "avg_precision": 0.28541007637672683,
    "kept": false
   },
   "harvest": {

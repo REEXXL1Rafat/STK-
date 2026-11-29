@@ -1,0 +1,20 @@
+SATARK Risk Window · Punjab and Haryana · Sun 29 Nov 2026
+Expected today: about 30 fire detections. Most in Firozpur, Muktsar, Sirsa, Hisar.
+
+Team 1
+  1. Firozpur · risk 6% · https://maps.google.com/?q=30.4750,73.9750
+Team 2
+  1. near Khuiyana Malkana, Sirsa · risk 5% · https://maps.google.com/?q=29.9250,74.6750
+
+These 2 stops cover about 0% of today's expected fires.
+
+Next days: tomorrow about 25 detections; day after about 24 detections
+Support first. Enforcement last.
+
+ਸਤਰਕ ਰਿਸਕ ਵਿੰਡੋ
+ਅੱਜ ਪਰਾਲੀ ਸਾੜਨ ਦਾ ਖ਼ਤਰਾ ਸਭ ਤੋਂ ਵੱਧ ਇੱਥੇ ਹੈ: Firozpur, Muktsar, Sirsa, Hisar
+ਟੀਮ 1: Firozpur (6%)
+ਟੀਮ 2: Khuiyana Malkana (5%)
+ਪਹਿਲਾਂ ਮਦਦ, ਸਜ਼ਾ ਬਾਅਦ ਵਿੱਚ। ਕਿਸਾਨ ਨੂੰ ਮਸ਼ੀਨ ਜਾਂ ਡੀਕੰਪੋਜ਼ਰ ਬਾਰੇ ਦੱਸੋ।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

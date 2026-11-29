@@ -10,136 +10,136 @@
  ],
  "test_season": 2025,
  "cells": 3535,
- "static_cells_ignored": 130,
+ "static_cells_ignored": 133,
  "extra_signals": [],
  "horizons": {
   "1": {
    "model": {
-    "auc": 0.8862361336840276,
-    "avg_precision": 0.17472645245660237,
-    "precision@25": 0.18238095238095234,
-    "precision@50": 0.15904761904761902,
-    "precision@100": 0.13464285714285715,
-    "catch@25": 0.06596934795379639,
-    "catch@50": 0.11454018205404282,
-    "catch@100": 0.18703396618366241
+    "auc": 0.8869087934405129,
+    "avg_precision": 0.17820788373014657,
+    "precision@25": 0.17952380952380956,
+    "precision@50": 0.1588095238095238,
+    "precision@100": 0.13345238095238093,
+    "catch@25": 0.0671224370598793,
+    "catch@50": 0.11187072843313217,
+    "catch@100": 0.1857261210680008
    },
    "persistence": {
-    "auc": 0.865250401532898,
-    "avg_precision": 0.1354467832930556,
-    "precision@25": 0.13142857142857145,
+    "auc": 0.8652815465527821,
+    "avg_precision": 0.13546126274915693,
+    "precision@25": 0.1319047619047619,
     "precision@50": 0.11500000000000002,
-    "precision@100": 0.10285714285714283,
-    "catch@25": 0.05002071335911751,
-    "catch@50": 0.08471416682004929,
-    "catch@100": 0.14695526659488678
+    "precision@100": 0.10273809523809523,
+    "catch@25": 0.0499274916946888,
+    "catch@50": 0.08473172038793564,
+    "catch@100": 0.14667494595050812
    },
    "climatology": {
-    "auc": 0.8546829296361663,
-    "avg_precision": 0.13303177588021461,
+    "auc": 0.8548211961939629,
+    "avg_precision": 0.13306015166277527,
     "precision@25": 0.13142857142857142,
     "precision@50": 0.11833333333333335,
     "precision@100": 0.10023809523809527,
-    "catch@25": 0.04846727475523949,
-    "catch@50": 0.08543910831212997,
-    "catch@100": 0.14032725989818573
+    "catch@25": 0.04847731441259384,
+    "catch@50": 0.08545680344104767,
+    "catch@100": 0.14035633206367493
    }
   },
   "2": {
    "model": {
-    "auc": 0.8764360253121435,
-    "avg_precision": 0.15073566150709714,
-    "precision@25": 0.1797590361445783,
-    "precision@50": 0.15253012048192768,
-    "precision@100": 0.12602409638554216,
-    "catch@25": 0.06439550966024399,
-    "catch@50": 0.10957623273134232,
-    "catch@100": 0.1752181202173233
+    "auc": 0.8760507165405848,
+    "avg_precision": 0.15010519661247307,
+    "precision@25": 0.18168674698795179,
+    "precision@50": 0.14771084337349394,
+    "precision@100": 0.12686746987951808,
+    "catch@25": 0.06638271361589432,
+    "catch@50": 0.1043008491396904,
+    "catch@100": 0.17255349457263947
    },
    "persistence": {
-    "auc": 0.8593469235715054,
-    "avg_precision": 0.12812823150345085,
-    "precision@25": 0.1272289156626506,
+    "auc": 0.859432413699286,
+    "avg_precision": 0.12816516271112283,
+    "precision@25": 0.127710843373494,
     "precision@50": 0.11277108433734939,
-    "precision@100": 0.09939759036144578,
-    "catch@25": 0.046011634171009064,
-    "catch@50": 0.07987120747566223,
-    "catch@100": 0.1350228488445282
+    "precision@100": 0.09927710843373493,
+    "catch@25": 0.046125076711177826,
+    "catch@50": 0.07988780736923218,
+    "catch@100": 0.1349470168352127
    },
    "climatology": {
-    "auc": 0.8541676117622777,
-    "avg_precision": 0.13319746791416365,
+    "auc": 0.85430673527344,
+    "avg_precision": 0.13322589824572204,
     "precision@25": 0.13012048192771083,
     "precision@50": 0.1183132530120482,
     "precision@100": 0.10072289156626507,
-    "catch@25": 0.04715413227677345,
-    "catch@50": 0.08423348516225815,
-    "catch@100": 0.1392812579870224
+    "catch@25": 0.04716392979025841,
+    "catch@50": 0.08425098657608032,
+    "catch@100": 0.13931019604206085
    }
   },
   "3": {
    "model": {
-    "auc": 0.8707323792693726,
-    "avg_precision": 0.1317050022210256,
-    "precision@25": 0.1595121951219512,
-    "precision@50": 0.13975609756097562,
-    "precision@100": 0.12121951219512195,
-    "catch@25": 0.05713988468050957,
-    "catch@50": 0.09658617526292801,
-    "catch@100": 0.16496668756008148
+    "auc": 0.8711449302918497,
+    "avg_precision": 0.12981602833568104,
+    "precision@25": 0.1629268292682927,
+    "precision@50": 0.13999999999999999,
+    "precision@100": 0.12073170731707318,
+    "catch@25": 0.057151779532432556,
+    "catch@50": 0.09639808535575867,
+    "catch@100": 0.1628149002790451
    },
    "persistence": {
-    "auc": 0.8516014544091675,
-    "avg_precision": 0.11625365023078833,
+    "auc": 0.8516883860897285,
+    "avg_precision": 0.11628632097836064,
     "precision@25": 0.1326829268292683,
-    "precision@50": 0.11439024390243903,
-    "precision@100": 0.09975609756097563,
-    "catch@25": 0.045899249613285065,
-    "catch@50": 0.07462531328201294,
-    "catch@100": 0.131036639213562
+    "precision@50": 0.11463414634146342,
+    "precision@100": 0.10000000000000002,
+    "catch@25": 0.04590880870819092,
+    "catch@50": 0.07474495470523834,
+    "catch@100": 0.1312721222639084
    },
    "climatology": {
-    "auc": 0.8535289962676997,
-    "avg_precision": 0.1333561573996998,
+    "auc": 0.8536689654674697,
+    "avg_precision": 0.13338463999509412,
     "precision@25": 0.1292682926829268,
     "precision@50": 0.1180487804878049,
     "precision@100": 0.1009756097560976,
-    "catch@25": 0.0464196503162384,
-    "catch@50": 0.08315986394882202,
-    "catch@100": 0.13821814954280853
+    "catch@25": 0.046429313719272614,
+    "catch@50": 0.08317717909812927,
+    "catch@100": 0.13824692368507385
    }
   }
  },
  "signal_tests": {
   "validated_on": 2024,
   "base": {
-   "catch@50": 0.13006889820098877,
-   "avg_precision": 0.286833604784395
+   "catch@50": 0.13323159515857697,
+   "avg_precision": 0.2901067872222039
   },
   "tried": {
    "festival": {
-    "catch@50": 0.13395293056964874,
-    "avg_precision": 0.2928783213470985,
+    "catch@50": 0.13263040781021118,
+    "avg_precision": 0.2918027957226298,
     "kept": false
    },
    "noaa21": {
-    "catch@50": 0.1333055943250656,
-    "avg_precision": 0.289027488479764,
+    "catch@50": 0.13517388701438904,
+    "avg_precision": 0.2939472496405327,
     "kept": false
    },
    "intensity": {
-    "catch@50": 0.13187219202518463,
-    "avg_precision": 0.2886761026885745,
+    "catch@50": 0.12953199446201324,
+    "avg_precision": 0.2902998381151801,
     "kept": false
    },
    "modis": {
-    "catch@50": 0.1317797154188156,
-    "avg_precision": 0.2893861127608831,
+    "catch@50": 0.13374029099941254,
+    "avg_precision": 0.2914387899520614,
     "kept": false
    },
    "wind_dir": {
-    "catch@50": 0.13302816450595856,
-    "avg_precision": 0.2911547922105516,
+    "catch@50": 0.13318535685539246,
+    "avg_precision": 0.28541007637672683,
     "kept": false
    },
    "harvest": {
@@ -154,683 +154,683 @@
   "kept": []
  },
  "test_cell_days": 304010,
- "test_fires": 9656,
- "share_cell_days_with_fire": 0.022285451136475773,
+ "test_fires": 9654,
+ "share_cell_days_with_fire": 0.022278872405512976,
  "model": {
-  "auc": 0.8862361336840276,
-  "avg_precision": 0.17472645245660237,
-  "precision@25": 0.18238095238095234,
-  "precision@50": 0.15904761904761902,
-  "precision@100": 0.13464285714285715,
-  "catch@25": 0.06596934795379639,
-  "catch@50": 0.11454018205404282,
-  "catch@100": 0.18703396618366241
+  "auc": 0.8869087934405129,
+  "avg_precision": 0.17820788373014657,
+  "precision@25": 0.17952380952380956,
+  "precision@50": 0.1588095238095238,
+  "precision@100": 0.13345238095238093,
+  "catch@25": 0.0671224370598793,
+  "catch@50": 0.11187072843313217,
+  "catch@100": 0.1857261210680008
  },
  "persistence": {
-  "auc": 0.865250401532898,
-  "avg_precision": 0.1354467832930556,
-  "precision@25": 0.13142857142857145,
+  "auc": 0.8652815465527821,
+  "avg_precision": 0.13546126274915693,
+  "precision@25": 0.1319047619047619,
   "precision@50": 0.11500000000000002,
-  "precision@100": 0.10285714285714283,
-  "catch@25": 0.05002071335911751,
-  "catch@50": 0.08471416682004929,
-  "catch@100": 0.14695526659488678
+  "precision@100": 0.10273809523809523,
+  "catch@25": 0.0499274916946888,
+  "catch@50": 0.08473172038793564,
+  "catch@100": 0.14667494595050812
  },
  "climatology": {
-  "auc": 0.8546829296361663,
-  "avg_precision": 0.13303177588021461,
+  "auc": 0.8548211961939629,
+  "avg_precision": 0.13306015166277527,
   "precision@25": 0.13142857142857142,
   "precision@50": 0.11833333333333335,
   "precision@100": 0.10023809523809527,
-  "catch@25": 0.04846727475523949,
-  "catch@50": 0.08543910831212997,
-  "catch@100": 0.14032725989818573
+  "catch@25": 0.04847731441259384,
+  "catch@50": 0.08545680344104767,
+  "catch@100": 0.14035633206367493
  },
  "district_totals": {
-  "model_mae": 3.605916129201781,
-  "yesterday_mae": 3.4747419357299805,
-  "model_corr": 0.8087802666621449
+  "model_mae": 3.47748887390489,
+  "yesterday_mae": 3.472569227218628,
+  "model_corr": 0.8105743992694933
  },
  "calibration": [
   {
-   "said": 0.01,
+   "said": 0.009,
    "saw": 0.007,
-   "n": 259359
+   "n": 258905
   },
   {
    "said": 0.071,
-   "saw": 0.064,
-   "n": 21780
+   "saw": 0.062,
+   "n": 21716
   },
   {
    "said": 0.139,
-   "saw": 0.119,
-   "n": 14719
+   "saw": 0.121,
+   "n": 15290
   },
   {
-   "said": 0.243,
-   "saw": 0.192,
-   "n": 4987
+   "said": 0.242,
+   "saw": 0.19,
+   "n": 4943
   },
   {
-   "said": 0.37,
-   "saw": 0.269,
-   "n": 2722
+   "said": 0.371,
+   "saw": 0.27,
+   "n": 2700
   },
   {
-   "said": 0.567,
-   "saw": 0.366,
-   "n": 423
+   "said": 0.564,
+   "saw": 0.392,
+   "n": 431
   },
   {
-   "said": 0.758,
-   "saw": 0.25,
-   "n": 20
+   "said": 0.752,
+   "saw": 0.28,
+   "n": 25
   }
  ],
  "backtest_daily": [
   {
    "date": "2025-09-16",
    "actual": 28.0,
-   "predicted": 9.5,
+   "predicted": 10.2,
    "model_catch": 0.6071428656578064,
    "persist_catch": 0.25
   },
   {
    "date": "2025-09-17",
    "actual": 20.0,
-   "predicted": 19.0,
+   "predicted": 18.8,
    "model_catch": 0.6499999761581421,
    "persist_catch": 0.6499999761581421
   },
   {
    "date": "2025-09-18",
    "actual": 22.0,
-   "predicted": 21.9,
+   "predicted": 21.6,
    "model_catch": 0.4545454680919647,
    "persist_catch": 0.40909090638160706
   },
   {
    "date": "2025-09-19",
    "actual": 6.0,
-   "predicted": 27.1,
+   "predicted": 28.4,
    "model_catch": 1.0,
    "persist_catch": 1.0
   },
   {
    "date": "2025-09-20",
    "actual": 11.0,
-   "predicted": 16.8,
+   "predicted": 18.0,
    "model_catch": 0.09090909361839294,
    "persist_catch": 0.09090909361839294
   },
   {
    "date": "2025-09-21",
    "actual": 17.0,
-   "predicted": 23.2,
+   "predicted": 27.4,
    "model_catch": 0.11764705926179886,
    "persist_catch": 0.05882352963089943
   },
   {
    "date": "2025-09-22",
    "actual": 11.0,
-   "predicted": 24.3,
-   "model_catch": 0.6363636255264282,
+   "predicted": 26.5,
+   "model_catch": 0.4545454680919647,
    "persist_catch": 0.09090909361839294
   },
   {
    "date": "2025-09-23",
    "actual": 17.0,
-   "predicted": 30.8,
+   "predicted": 31.3,
    "model_catch": 0.23529411852359772,
    "persist_catch": 0.11764705926179886
   },
   {
    "date": "2025-09-24",
    "actual": 39.0,
-   "predicted": 37.2,
-   "model_catch": 0.23076923191547394,
+   "predicted": 37.5,
+   "model_catch": 0.20512820780277252,
    "persist_catch": 0.07692307978868484
   },
   {
    "date": "2025-09-25",
    "actual": 32.0,
-   "predicted": 41.7,
-   "model_catch": 0.25,
+   "predicted": 44.2,
+   "model_catch": 0.21875,
    "persist_catch": 0.125
   },
   {
    "date": "2025-09-26",
    "actual": 19.0,
-   "predicted": 47.0,
+   "predicted": 45.1,
    "model_catch": 0.21052631735801697,
    "persist_catch": 0.31578946113586426
   },
   {
    "date": "2025-09-27",
    "actual": 17.0,
-   "predicted": 40.6,
+   "predicted": 40.4,
    "model_catch": 0.1764705926179886,
    "persist_catch": 0.05882352963089943
   },
   {
    "date": "2025-09-28",
    "actual": 36.0,
-   "predicted": 42.3,
+   "predicted": 42.2,
    "model_catch": 0.2777777910232544,
    "persist_catch": 0.1944444477558136
   },
   {
    "date": "2025-09-29",
    "actual": 17.0,
-   "predicted": 37.0,
+   "predicted": 36.4,
    "model_catch": 0.1764705926179886,
    "persist_catch": 0.23529411852359772
   },
   {
    "date": "2025-09-30",
    "actual": 18.0,
-   "predicted": 48.2,
-   "model_catch": 0.1111111119389534,
+   "predicted": 46.0,
+   "model_catch": 0.1666666716337204,
    "persist_catch": 0.3333333432674408
   },
   {
    "date": "2025-10-01",
    "actual": 20.0,
-   "predicted": 42.7,
-   "model_catch": 0.30000001192092896,
+   "predicted": 41.1,
+   "model_catch": 0.25,
    "persist_catch": 0.25
   },
   {
    "date": "2025-10-02",
    "actual": 11.0,
-   "predicted": 34.2,
+   "predicted": 32.5,
    "model_catch": 0.1818181872367859,
    "persist_catch": 0.09090909361839294
   },
   {
    "date": "2025-10-03",
    "actual": 15.0,
-   "predicted": 22.5,
-   "model_catch": 0.2666666805744171,
+   "predicted": 22.9,
+   "model_catch": 0.06666667014360428,
    "persist_catch": 0.20000000298023224
   },
   {
    "date": "2025-10-04",
    "actual": 38.0,
-   "predicted": 37.3,
-   "model_catch": 0.2631579041481018,
+   "predicted": 39.1,
+   "model_catch": 0.28947368264198303,
    "persist_catch": 0.21052631735801697
   },
   {
    "date": "2025-10-05",
    "actual": 29.0,
-   "predicted": 25.6,
-   "model_catch": 0.03448275849223137,
+   "predicted": 28.7,
+   "model_catch": 0.1034482792019844,
    "persist_catch": 0.03448275849223137
   },
   {
    "date": "2025-10-06",
    "actual": 13.0,
-   "predicted": 5.6,
+   "predicted": 7.1,
    "model_catch": 0.0,
    "persist_catch": 0.0
   },
   {
    "date": "2025-10-07",
    "actual": 0.0,
-   "predicted": 5.3,
+   "predicted": 5.6,
    "model_catch": null,
    "persist_catch": null
   },
   {
    "date": "2025-10-08",
    "actual": 0.0,
-   "predicted": 11.5,
+   "predicted": 11.8,
    "model_catch": null,
    "persist_catch": null
   },
   {
    "date": "2025-10-09",
    "actual": 6.0,
-   "predicted": 13.9,
+   "predicted": 13.3,
    "model_catch": 0.3333333432674408,
    "persist_catch": 0.0
   },
   {
    "date": "2025-10-10",
    "actual": 43.0,
-   "predicted": 33.2,
-   "model_catch": 0.06976744532585144,
+   "predicted": 27.8,
+   "model_catch": 0.09302325546741486,
    "persist_catch": 0.023255813866853714
   },
   {
    "date": "2025-10-11",
    "actual": 43.0,
-   "predicted": 91.5,
+   "predicted": 77.4,
    "model_catch": 0.3255814015865326,
    "persist_catch": 0.09302325546741486
   },
   {
    "date": "2025-10-12",
    "actual": 40.0,
-   "predicted": 127.1,
-   "model_catch": 0.22499999403953552,
+   "predicted": 103.4,
+   "model_catch": 0.17499999701976776,
    "persist_catch": 0.30000001192092896
   },
   {
    "date": "2025-10-13",
    "actual": 21.0,
-   "predicted": 151.4,
+   "predicted": 119.3,
    "model_catch": 0.4285714328289032,
    "persist_catch": 0.0
   },
   {
    "date": "2025-10-14",
    "actual": 46.0,
-   "predicted": 104.0,
-   "model_catch": 0.3478260934352875,
+   "predicted": 89.2,
+   "model_catch": 0.32608696818351746,
    "persist_catch": 0.19565217196941376
   },
   {
    "date": "2025-10-15",
    "actual": 50.0,
-   "predicted": 118.7,
+   "predicted": 109.8,
    "model_catch": 0.36000001430511475,
    "persist_catch": 0.23999999463558197
   },
   {
    "date": "2025-10-16",
    "actual": 69.0,
-   "predicted": 96.0,
-   "model_catch": 0.3188405930995941,
+   "predicted": 100.9,
+   "model_catch": 0.260869562625885,
    "persist_catch": 0.2028985470533371
   },
   {
    "date": "2025-10-17",
    "actual": 58.0,
-   "predicted": 109.8,
-   "model_catch": 0.32758620381355286,
+   "predicted": 110.8,
+   "model_catch": 0.2931034564971924,
    "persist_catch": 0.17241379618644714
   },
   {
    "date": "2025-10-18",
    "actual": 64.0,
-   "predicted": 115.5,
-   "model_catch": 0.375,
+   "predicted": 99.8,
+   "model_catch": 0.34375,
    "persist_catch": 0.203125
   },
   {
    "date": "2025-10-19",
    "actual": 136.0,
-   "predicted": 128.0,
-   "model_catch": 0.27941176295280457,
+   "predicted": 116.6,
+   "model_catch": 0.2720588147640228,
    "persist_catch": 0.16911764442920685
   },
   {
    "date": "2025-10-20",
    "actual": 155.0,
-   "predicted": 144.6,
-   "model_catch": 0.13548387587070465,
+   "predicted": 151.8,
+   "model_catch": 0.17419354617595673,
    "persist_catch": 0.07741935551166534
   },
   {
    "date": "2025-10-21",
    "actual": 195.0,
-   "predicted": 168.6,
-   "model_catch": 0.13333334028720856,
+   "predicted": 185.1,
+   "model_catch": 0.11794871836900711,
    "persist_catch": 0.07692307978868484
   },
   {
    "date": "2025-10-22",
    "actual": 191.0,
-   "predicted": 211.1,
+   "predicted": 211.8,
    "model_catch": 0.13612565398216248,
    "persist_catch": 0.0628272220492363
   },
   {
    "date": "2025-10-23",
    "actual": 74.0,
-   "predicted": 204.8,
-   "model_catch": 0.13513512909412384,
+   "predicted": 182.6,
+   "model_catch": 0.12162162363529205,
    "persist_catch": 0.09459459781646729
   },
   {
    "date": "2025-10-24",
    "actual": 65.0,
-   "predicted": 145.9,
-   "model_catch": 0.10769230872392654,
+   "predicted": 142.7,
+   "model_catch": 0.1230769231915474,
    "persist_catch": 0.0923076942563057
   },
   {
    "date": "2025-10-25",
    "actual": 150.0,
-   "predicted": 156.9,
-   "model_catch": 0.14000000059604645,
+   "predicted": 157.6,
+   "model_catch": 0.1733333319425583,
    "persist_catch": 0.1133333370089531
   },
   {
    "date": "2025-10-26",
    "actual": 266.0,
-   "predicted": 252.1,
-   "model_catch": 0.11654135584831238,
+   "predicted": 233.4,
+   "model_catch": 0.13533835113048553,
    "persist_catch": 0.0827067643404007
   },
   {
    "date": "2025-10-27",
    "actual": 176.0,
-   "predicted": 200.9,
-   "model_catch": 0.10795454680919647,
+   "predicted": 209.8,
+   "model_catch": 0.11931817978620529,
    "persist_catch": 0.0625
   },
   {
    "date": "2025-10-28",
    "actual": 96.0,
-   "predicted": 203.6,
+   "predicted": 200.0,
    "model_catch": 0.15625,
    "persist_catch": 0.0625
   },
   {
    "date": "2025-10-29",
    "actual": 263.0,
-   "predicted": 195.4,
-   "model_catch": 0.1444866955280304,
+   "predicted": 184.1,
+   "model_catch": 0.1292775720357895,
    "persist_catch": 0.10646387934684753
   },
   {
    "date": "2025-10-30",
    "actual": 291.0,
-   "predicted": 275.0,
-   "model_catch": 0.18900343775749207,
+   "predicted": 273.7,
+   "model_catch": 0.17869415879249573,
    "persist_catch": 0.10996563732624054
   },
   {
    "date": "2025-10-31",
    "actual": 517.0,
-   "predicted": 333.5,
+   "predicted": 338.8,
    "model_catch": 0.12959380447864532,
    "persist_catch": 0.12959380447864532
   },
   {
    "date": "2025-11-01",
    "actual": 472.0,
-   "predicted": 518.7,
-   "model_catch": 0.0762711837887764,
+   "predicted": 548.4,
+   "model_catch": 0.06991525739431381,
    "persist_catch": 0.052966102957725525
   },
   {
    "date": "2025-11-02",
    "actual": 475.0,
-   "predicted": 447.6,
-   "model_catch": 0.07578947395086288,
+   "predicted": 386.5,
+   "model_catch": 0.06947368383407593,
    "persist_catch": 0.06947368383407593
   },
   {
    "date": "2025-11-03",
    "actual": 263.0,
-   "predicted": 405.7,
-   "model_catch": 0.10266159474849701,
+   "predicted": 401.1,
+   "model_catch": 0.11787072569131851,
    "persist_catch": 0.06463878601789474
   },
   {
    "date": "2025-11-04",
    "actual": 497.0,
-   "predicted": 389.2,
-   "model_catch": 0.08651911467313766,
+   "predicted": 344.8,
+   "model_catch": 0.08853118866682053,
    "persist_catch": 0.05231388285756111
   },
   {
    "date": "2025-11-05",
    "actual": 216.0,
-   "predicted": 589.2,
+   "predicted": 599.0,
    "model_catch": 0.018518518656492233,
    "persist_catch": 0.009259259328246117
   },
   {
    "date": "2025-11-06",
    "actual": 379.0,
-   "predicted": 364.6,
-   "model_catch": 0.07124010473489761,
+   "predicted": 344.4,
+   "model_catch": 0.06068601459264755,
    "persist_catch": 0.09498680382966995
   },
   {
    "date": "2025-11-07",
    "actual": 425.0,
-   "predicted": 555.6,
-   "model_catch": 0.0658823549747467,
+   "predicted": 598.7,
+   "model_catch": 0.05882352963089943,
    "persist_catch": 0.04235294088721275
   },
   {
    "date": "2025-11-08",
    "actual": 419.0,
-   "predicted": 403.6,
-   "model_catch": 0.09785202890634537,
+   "predicted": 407.3,
+   "model_catch": 0.09307876229286194,
    "persist_catch": 0.08353222161531448
   },
   {
    "date": "2025-11-09",
    "actual": 523.0,
-   "predicted": 628.6,
-   "model_catch": 0.07074569910764694,
+   "predicted": 652.3,
+   "model_catch": 0.07648183405399323,
    "persist_catch": 0.06883364915847778
   },
   {
    "date": "2025-11-10",
    "actual": 404.0,
-   "predicted": 667.1,
-   "model_catch": 0.07920791953802109,
+   "predicted": 529.3,
+   "model_catch": 0.08663365989923477,
    "persist_catch": 0.06435643881559372
   },
   {
    "date": "2025-11-11",
    "actual": 432.0,
-   "predicted": 554.0,
-   "model_catch": 0.09259258955717087,
+   "predicted": 487.1,
+   "model_catch": 0.08564814925193787,
    "persist_catch": 0.07407407462596893
   },
   {
    "date": "2025-11-12",
    "actual": 173.0,
-   "predicted": 513.8,
+   "predicted": 453.9,
    "model_catch": 0.06936416029930115,
    "persist_catch": 0.04624277353286743
   },
   {
    "date": "2025-11-13",
    "actual": 208.0,
-   "predicted": 265.3,
-   "model_catch": 0.07692307978868484,
+   "predicted": 255.5,
+   "model_catch": 0.057692307978868484,
    "persist_catch": 0.07211538404226303
   },
   {
    "date": "2025-11-14",
    "actual": 160.0,
-   "predicted": 278.6,
-   "model_catch": 0.07500000298023224,
+   "predicted": 263.5,
+   "model_catch": 0.0625,
    "persist_catch": 0.05624999850988388
   },
   {
    "date": "2025-11-15",
    "actual": 182.0,
-   "predicted": 232.4,
-   "model_catch": 0.09890110045671463,
+   "predicted": 208.7,
+   "model_catch": 0.10439560562372208,
    "persist_catch": 0.12087912112474442
   },
   {
    "date": "2025-11-16",
-   "actual": 238.0,
-   "predicted": 257.0,
-   "model_catch": 0.054621849209070206,
-   "persist_catch": 0.029411764815449715
+   "actual": 237.0,
+   "predicted": 251.7,
+   "model_catch": 0.04641350358724594,
+   "persist_catch": 0.029535865411162376
   },
   {
    "date": "2025-11-17",
    "actual": 81.0,
-   "predicted": 250.0,
-   "model_catch": 0.02469135820865631,
+   "predicted": 250.2,
+   "model_catch": 0.012345679104328156,
    "persist_catch": 0.08641975373029709
   },
   {
    "date": "2025-11-18",
    "actual": 51.0,
-   "predicted": 172.5,
-   "model_catch": 0.09803921729326248,
+   "predicted": 154.4,
+   "model_catch": 0.11764705926179886,
    "persist_catch": 0.0
   },
   {
    "date": "2025-11-19",
    "actual": 45.0,
-   "predicted": 187.8,
-   "model_catch": 0.1111111119389534,
+   "predicted": 176.4,
+   "model_catch": 0.06666667014360428,
    "persist_catch": 0.08888889104127884
   },
   {
    "date": "2025-11-20",
    "actual": 49.0,
-   "predicted": 195.2,
+   "predicted": 227.3,
    "model_catch": 0.06122449040412903,
    "persist_catch": 0.06122449040412903
   },
   {
    "date": "2025-11-21",
    "actual": 43.0,
-   "predicted": 207.9,
+   "predicted": 228.4,
    "model_catch": 0.06976744532585144,
    "persist_catch": 0.1627907007932663
   },
   {
    "date": "2025-11-22",
-   "actual": 53.0,
-   "predicted": 147.7,
-   "model_catch": 0.01886792480945587,
-   "persist_catch": 0.03773584961891174
+   "actual": 52.0,
+   "predicted": 125.3,
+   "model_catch": 0.01923076994717121,
+   "persist_catch": 0.03846153989434242
   },
   {
    "date": "2025-11-23",
    "actual": 43.0,
-   "predicted": 131.1,
-   "model_catch": 0.11627907305955887,
+   "predicted": 111.1,
+   "model_catch": 0.04651162773370743,
    "persist_catch": 0.09302325546741486
   },
   {
    "date": "2025-11-24",
    "actual": 16.0,
-   "predicted": 103.0,
+   "predicted": 96.4,
    "model_catch": 0.0,
    "persist_catch": 0.0
   },
   {
    "date": "2025-11-25",
    "actual": 23.0,
-   "predicted": 73.0,
-   "model_catch": 0.0,
+   "predicted": 68.7,
+   "model_catch": 0.043478261679410934,
    "persist_catch": 0.0
   },
   {
    "date": "2025-11-26",
    "actual": 31.0,
-   "predicted": 70.5,
-   "model_catch": 0.06451612710952759,
+   "predicted": 60.2,
+   "model_catch": 0.032258063554763794,
    "persist_catch": 0.0
   },
   {
    "date": "2025-11-27",
    "actual": 39.0,
-   "predicted": 54.1,
-   "model_catch": 0.025641025975346565,
+   "predicted": 48.6,
+   "model_catch": 0.0,
    "persist_catch": 0.0
   },
   {
    "date": "2025-11-28",
    "actual": 24.0,
-   "predicted": 56.4,
+   "predicted": 53.4,
    "model_catch": 0.0416666679084301,
    "persist_catch": 0.0416666679084301
   },
   {
    "date": "2025-11-29",
    "actual": 11.0,
-   "predicted": 53.3,
+   "predicted": 51.2,
    "model_catch": 0.09090909361839294,
    "persist_catch": 0.09090909361839294
   },
   {
    "date": "2025-11-30",
    "actual": 24.0,
-   "predicted": 40.2,
+   "predicted": 42.3,
    "model_catch": 0.0,
    "persist_catch": 0.0833333358168602
   },
   {
    "date": "2025-12-01",
    "actual": 18.0,
-   "predicted": 36.9,
+   "predicted": 35.9,
    "model_catch": 0.0,
    "persist_catch": 0.3888888955116272
   },
   {
    "date": "2025-12-02",
    "actual": 18.0,
-   "predicted": 34.9,
-   "model_catch": 0.0555555559694767,
+   "predicted": 34.0,
+   "model_catch": 0.0,
    "persist_catch": 0.0
   },
   {
    "date": "2025-12-03",
    "actual": 18.0,
-   "predicted": 35.4,
+   "predicted": 34.2,
    "model_catch": 0.0,
    "persist_catch": 0.0555555559694767
   },
   {
    "date": "2025-12-04",
    "actual": 12.0,
-   "predicted": 33.9,
-   "model_catch": 0.1666666716337204,
+   "predicted": 35.2,
+   "model_catch": 0.25,
    "persist_catch": 0.1666666716337204
   },
   {
    "date": "2025-12-05",
    "actual": 16.0,
-   "predicted": 30.8,
-   "model_catch": 0.0,
+   "predicted": 35.0,
+   "model_catch": 0.0625,
    "persist_catch": 0.0625
   },
   {
    "date": "2025-12-06",
    "actual": 17.0,
-   "predicted": 32.0,
+   "predicted": 32.7,
    "model_catch": 0.0,
    "persist_catch": 0.0
   },
   {
    "date": "2025-12-07",
    "actual": 19.0,
-   "predicted": 28.7,
+   "predicted": 30.4,
    "model_catch": 0.10526315867900848,
    "persist_catch": 0.10526315867900848
   },
   {
    "date": "2025-12-08",
    "actual": 19.0,
-   "predicted": 28.3,
-   "model_catch": 0.05263157933950424,
+   "predicted": 29.6,
+   "model_catch": 0.10526315867900848,
    "persist_catch": 0.15789473056793213
   },
   {
    "date": "2025-12-09",
    "actual": 52.0,
-   "predicted": 27.8,
+   "predicted": 28.4,
    "model_catch": 0.3076923191547394,
    "persist_catch": 0.01923076994717121
   },
   {
    "date": "2025-12-10",
    "actual": 17.0,
-   "predicted": 43.1,
-   "model_catch": 0.05882352963089943,
+   "predicted": 45.5,
+   "model_catch": 0.0,
    "persist_catch": 0.05882352963089943
   }
  ],
- "generated": "2026-11-22"
+ "generated": "2026-11-29"
 }
