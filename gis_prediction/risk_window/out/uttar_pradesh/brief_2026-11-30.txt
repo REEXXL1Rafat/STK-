@@ -1,0 +1,44 @@
+SATARK Risk Window · Uttar Pradesh · Mon 30 Nov 2026
+Expected today: about 206 fire detections. Most in Maharajganj, Kushinagar, Rae Bareli, Sultanpur.
+
+Team 1
+  1. near Sarpataha, Jaunpur · risk 45% · https://maps.google.com/?q=26.1250,82.5250
+  2. near Amilia Sikara, Sultanpur · risk 28% · https://maps.google.com/?q=26.2750,82.2750
+  3. near Balaiya Jagdishpur, Ambedkar Nagar · risk 41% · https://maps.google.com/?q=26.4750,82.6750
+  4. near Shitalganj, Pratapgarh · risk 35% · https://maps.google.com/?q=26.1750,81.6250
+Team 2
+  1. Deoria · risk 36% · https://maps.google.com/?q=26.6250,83.7250
+  2. Chandauli · risk 34% · https://maps.google.com/?q=25.1250,83.3250
+  3. near Rajamau, Sultanpur · risk 29% · https://maps.google.com/?q=26.3750,81.5750
+  4. near Asother, Fatehpur · risk 34% · https://maps.google.com/?q=25.7250,80.8750
+Team 3
+  1. near Uska, Maharajganj · risk 57% · https://maps.google.com/?q=27.0750,83.5250
+  2. near Devipur, Maharajganj · risk 29% · https://maps.google.com/?q=27.0250,83.4250
+  3. near Bandoh, Maharajganj · risk 29% · https://maps.google.com/?q=27.3750,83.4250
+  4. near Laxmipur Khurd, Maharajganj · risk 40% · https://maps.google.com/?q=27.3750,83.7250
+Team 4
+  1. near Sabarhad, Kushinagar · risk 69% · https://maps.google.com/?q=26.8250,83.6750
+  2. near Baraipur, Gorakhpur · risk 40% · https://maps.google.com/?q=26.7750,83.5750
+  3. near Jaddupipra, Kushinagar · risk 45% · https://maps.google.com/?q=26.9250,83.6250
+  4. near Pakdi Bishunpur, Maharajganj · risk 42% · https://maps.google.com/?q=27.0250,83.6250
+Team 5
+  1. near Parsauni, Maharajganj · risk 63% · https://maps.google.com/?q=27.2750,83.6750
+  2. near Neta Surhurwa, Maharajganj · risk 40% · https://maps.google.com/?q=27.2250,83.5750
+  3. near Laxmipurshiwala, Maharajganj · risk 61% · https://maps.google.com/?q=27.1250,83.6250
+  4. near Germa, Maharajganj · risk 33% · https://maps.google.com/?q=27.1750,83.7250
+
+These 20 stops cover about 7% of today's expected fires.
+
+Next days: tomorrow about 213 detections; day after about 204 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Maharajganj, Kushinagar, Rae Bareli, Sultanpur
+टीम 1: Sarpataha (45%) → Amilia Sikara (28%) → Balaiya Jagdishpur (41%) → Shitalganj (35%)
+टीम 2: Deoria (36%) → Chandauli (34%) → Rajamau (29%) → Asother (34%)
+टीम 3: Uska (57%) → Devipur (29%) → Bandoh (29%) → Laxmipur Khurd (40%)
+टीम 4: Sabarhad (69%) → Baraipur (40%) → Jaddupipra (45%) → Pakdi Bishunpur (42%)
+टीम 5: Parsauni (63%) → Neta Surhurwa (40%) → Laxmipurshiwala (61%) → Germa (33%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

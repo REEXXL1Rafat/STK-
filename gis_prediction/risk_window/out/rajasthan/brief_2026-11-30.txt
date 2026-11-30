@@ -1,0 +1,43 @@
+SATARK Risk Window · Rajasthan · Mon 30 Nov 2026
+Expected today: about 17870 fire detections. Most in Kota, Jodhpur, Jaisalmer, Bikaner.
+
+Team 1
+  1. Jodhpur · risk 41% · https://maps.google.com/?q=27.4750,72.4250
+  2. Jaisalmer · risk 5% · https://maps.google.com/?q=26.6750,71.2250
+  3. near Arang, Barmer · risk 23% · https://maps.google.com/?q=26.2750,71.1750
+  4. Ganganagar · risk 5% · https://maps.google.com/?q=29.3250,73.7750
+Team 2
+  1. Jodhpur · risk 24% · https://maps.google.com/?q=27.4250,72.3250
+  2. Jodhpur · risk 17% · https://maps.google.com/?q=27.3750,72.2250
+  3. Jodhpur · risk 16% · https://maps.google.com/?q=27.3750,72.1250
+  4. Jodhpur · risk 10% · https://maps.google.com/?q=27.3750,72.0250
+Team 3
+  1. near Kheemara, Pali · risk 31% · https://maps.google.com/?q=25.3250,73.2250
+  2. near Mathania, Jodhpur · risk 20% · https://maps.google.com/?q=26.5250,72.8750
+  3. Jodhpur · risk 21% · https://maps.google.com/?q=26.7250,73.1750
+  4. near Kathoti, Nagaur · risk 8% · https://maps.google.com/?q=27.2250,74.2750
+Team 4
+  1. near Fatehpura, Hanumangarh · risk 34% · https://maps.google.com/?q=29.6250,74.3750
+  2. near Makkasar, Hanumangarh · risk 27% · https://maps.google.com/?q=29.5750,74.2250
+  3. near Kalibanga, Hanumangarh · risk 7% · https://maps.google.com/?q=29.4750,74.1250
+  4. near Rampura, Ganganagar · risk 8% · https://maps.google.com/?q=29.3750,73.9250
+Team 5
+  1. near Gandawar, Sawai Madhopur · risk 20% · https://maps.google.com/?q=25.8750,76.6250
+  2. near Shahnawda, Kota · risk 10% · https://maps.google.com/?q=25.4750,76.5250
+  3. near Surewali, Hanumangarh · risk 11% · https://maps.google.com/?q=29.5750,74.5750
+
+These 19 stops cover about 0% of today's expected fires.
+
+Next days: tomorrow about 49 detections; day after about 48 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Kota, Jodhpur, Jaisalmer, Bikaner
+टीम 1: Jodhpur (41%) → Jaisalmer (5%) → Arang (23%) → Ganganagar (5%)
+टीम 2: Jodhpur (24%) → Jodhpur (17%) → Jodhpur (16%) → Jodhpur (10%)
+टीम 3: Kheemara (31%) → Mathania (20%) → Jodhpur (21%) → Kathoti (8%)
+टीम 4: Fatehpura (34%) → Makkasar (27%) → Kalibanga (7%) → Rampura (8%)
+टीम 5: Gandawar (20%) → Shahnawda (10%) → Surewali (11%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
