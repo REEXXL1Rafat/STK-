@@ -1,0 +1,31 @@
+SATARK Risk Window · Rajasthan · Tue 01 Dec 2026
+Expected today: about 20095 fire detections. Most in Kota, Hanumangarh, Jodhpur, Jaisalmer.
+
+Team 1
+  1. Jodhpur · risk 8% · https://maps.google.com/?q=27.3750,72.2250
+  2. Jodhpur · risk 5% · https://maps.google.com/?q=27.3750,72.1250
+  3. Jodhpur · risk 7% · https://maps.google.com/?q=27.4250,72.3250
+Team 2
+  1. Jodhpur · risk 6% · https://maps.google.com/?q=27.4750,72.4250
+Team 3
+  1. near Chak 34 Stg, Hanumangarh · risk 6% · https://maps.google.com/?q=29.3750,73.9750
+Team 4
+  1. near Fatehpura, Hanumangarh · risk 5% · https://maps.google.com/?q=29.6250,74.3750
+Team 5
+  1. near Surewali, Hanumangarh · risk 6% · https://maps.google.com/?q=29.5750,74.5750
+
+These 7 stops cover about 0% of today's expected fires.
+
+Next days: tomorrow about 50 detections; day after about 48 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Kota, Hanumangarh, Jodhpur, Jaisalmer
+टीम 1: Jodhpur (8%) → Jodhpur (5%) → Jodhpur (7%)
+टीम 2: Jodhpur (6%)
+टीम 3: Chak 34 Stg (6%)
+टीम 4: Fatehpura (5%)
+टीम 5: Surewali (6%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
