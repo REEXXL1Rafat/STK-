@@ -1,0 +1,44 @@
+SATARK Risk Window · Uttar Pradesh · Thu 03 Dec 2026
+Expected today: about 293 fire detections. Most in Maharajganj, Chandauli, Kushinagar, Kheri.
+
+Team 1
+  1. near Fatehpur Belabagh, Ambedkar Nagar · risk 52% · https://maps.google.com/?q=26.4750,82.6250
+  2. near Mainpur, Ambedkar Nagar · risk 45% · https://maps.google.com/?q=26.4250,82.7250
+  3. near Sarpataha, Jaunpur · risk 39% · https://maps.google.com/?q=26.1250,82.5250
+  4. near Shankarganj, Rae Bareli · risk 32% · https://maps.google.com/?q=26.3750,81.5250
+Team 2
+  1. near Dusauti, Chandauli · risk 80% · https://maps.google.com/?q=25.1750,83.3250
+  2. near Akauni, Chandauli · risk 37% · https://maps.google.com/?q=25.2250,83.2250
+  3. near Ramgarh So Chandauli, Chandauli · risk 61% · https://maps.google.com/?q=25.3750,83.4750
+  4. near Asother, Fatehpur · risk 54% · https://maps.google.com/?q=25.7750,80.8750
+Team 3
+  1. near Sabarhad, Kushinagar · risk 82% · https://maps.google.com/?q=26.8250,83.6750
+  2. near Patra Bazar, Gorakhpur · risk 44% · https://maps.google.com/?q=26.8250,83.5250
+  3. near Jaddupipra, Maharajganj · risk 67% · https://maps.google.com/?q=26.9750,83.6250
+  4. near Rajaura Khurd, Maharajganj · risk 47% · https://maps.google.com/?q=27.0250,83.4750
+Team 4
+  1. near Badhaiya, Maharajganj · risk 90% · https://maps.google.com/?q=27.0750,83.5750
+  2. near Basantpur, Maharajganj · risk 75% · https://maps.google.com/?q=27.1750,83.5750
+  3. near Laxmipurektanga, Maharajganj · risk 63% · https://maps.google.com/?q=27.1250,83.6750
+  4. near Laxmipurdeurwa, Maharajganj · risk 38% · https://maps.google.com/?q=27.2250,83.7250
+Team 5
+  1. near Laxmipur Khurd, Maharajganj · risk 43% · https://maps.google.com/?q=27.3750,83.7250
+  2. near Garhmalpur, Ballia · risk 33% · https://maps.google.com/?q=25.8250,84.0250
+  3. near Khardiha, Ghazipur · risk 43% · https://maps.google.com/?q=25.6250,83.8750
+  4. near Gahmar, Ghazipur · risk 32% · https://maps.google.com/?q=25.4750,83.8250
+
+These 20 stops cover about 6% of today's expected fires.
+
+Next days: tomorrow about 253 detections; day after about 196 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Maharajganj, Chandauli, Kushinagar, Kheri
+टीम 1: Fatehpur Belabagh (52%) → Mainpur (45%) → Sarpataha (39%) → Shankarganj (32%)
+टीम 2: Dusauti (80%) → Akauni (37%) → Ramgarh So Chandauli (61%) → Asother (54%)
+टीम 3: Sabarhad (82%) → Patra Bazar (44%) → Jaddupipra (67%) → Rajaura Khurd (47%)
+टीम 4: Badhaiya (90%) → Basantpur (75%) → Laxmipurektanga (63%) → Laxmipurdeurwa (38%)
+टीम 5: Laxmipur Khurd (43%) → Garhmalpur (33%) → Khardiha (43%) → Gahmar (32%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
