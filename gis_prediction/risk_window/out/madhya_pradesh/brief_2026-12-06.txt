@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Sun 06 Dec 2026
+Expected today: about 206 fire detections. Most in Jabalpur, Satna, Gwalior, Raisen.
+
+Team 1
+  1. near Dhigwas, Shivpuri · risk 35% · https://maps.google.com/?q=25.7250,77.9750
+  2. near Kerua, Gwalior · risk 20% · https://maps.google.com/?q=25.7250,78.0750
+  3. near Itma, Gwalior · risk 16% · https://maps.google.com/?q=25.8750,78.0750
+  4. near Ladhwaya, Gwalior · risk 16% · https://maps.google.com/?q=25.9750,78.2250
+Team 2
+  1. Jabalpur · risk 59% · https://maps.google.com/?q=23.2750,79.7250
+  2. near Sukha Bharatpur, Jabalpur · risk 55% · https://maps.google.com/?q=23.2750,79.8250
+  3. near Amahinota, Jabalpur · risk 34% · https://maps.google.com/?q=23.1750,79.8250
+  4. near Sahajpura, Jabalpur · risk 18% · https://maps.google.com/?q=23.1750,79.7250
+Team 3
+  1. near Khinni, Jabalpur · risk 49% · https://maps.google.com/?q=23.3750,79.9750
+  2. near Agaria Tikaria, Jabalpur · risk 29% · https://maps.google.com/?q=23.3750,80.0750
+  3. near Talad, Jabalpur · risk 30% · https://maps.google.com/?q=23.5250,80.0250
+  4. near Majholi, Jabalpur · risk 21% · https://maps.google.com/?q=23.5250,79.9250
+Team 4
+  1. near Khirhani, Jabalpur · risk 31% · https://maps.google.com/?q=23.2750,79.9750
+  2. near Kohani Deori, Jabalpur · risk 19% · https://maps.google.com/?q=23.3750,79.8250
+  3. near Silgi, Mandla · risk 22% · https://maps.google.com/?q=22.5250,80.3750
+  4. near Jaharmau, Mandla · risk 15% · https://maps.google.com/?q=22.4250,80.3750
+Team 5
+  1. near Baroli, Rewa · risk 64% · https://maps.google.com/?q=24.9750,81.5250
+  2. Rewa · risk 19% · https://maps.google.com/?q=24.9750,81.4250
+  3. Rewa · risk 19% · https://maps.google.com/?q=24.9750,81.7750
+  4. Satna · risk 16% · https://maps.google.com/?q=24.6750,81.0250
+
+These 20 stops cover about 2% of today's expected fires.
+
+Next days: tomorrow about 206 detections; day after about 209 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Jabalpur, Satna, Gwalior, Raisen
+टीम 1: Dhigwas (35%) → Kerua (20%) → Itma (16%) → Ladhwaya (16%)
+टीम 2: Jabalpur (59%) → Sukha Bharatpur (55%) → Amahinota (34%) → Sahajpura (18%)
+टीम 3: Khinni (49%) → Agaria Tikaria (29%) → Talad (30%) → Majholi (21%)
+टीम 4: Khirhani (31%) → Kohani Deori (19%) → Silgi (22%) → Jaharmau (15%)
+टीम 5: Baroli (64%) → Rewa (19%) → Rewa (19%) → Satna (16%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

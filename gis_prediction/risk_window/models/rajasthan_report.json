@@ -10,7 +10,7 @@
  ],
  "test_season": 2025,
  "cells": 4356,
- "static_cells_ignored": 211,
+ "static_cells_ignored": 216,
  "extra_signals": [],
  "horizons": {
   "1": {
@@ -797,5 +797,5 @@
    "persist_catch": 0.0
   }
  ],
- "generated": "2026-11-29"
+ "generated": "2026-12-06"
 }

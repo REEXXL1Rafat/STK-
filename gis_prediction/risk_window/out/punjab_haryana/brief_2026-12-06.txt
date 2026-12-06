@@ -1,0 +1,23 @@
+SATARK Risk Window · Punjab and Haryana · Sun 06 Dec 2026
+Expected today: about 12 fire detections. Most in Mansa, Hisar, Firozpur, Gurdaspur.
+
+Team 1
+  1. near Mankhera, Mansa · risk 8% · https://maps.google.com/?q=29.5750,75.2250
+Team 2
+  1. near Khaira Kalan, Mansa · risk 18% · https://maps.google.com/?q=29.6750,75.2750
+Team 3
+  1. near Chandrawal, Hisar · risk 9% · https://maps.google.com/?q=29.2250,75.7250
+
+These 3 stops cover about 4% of today's expected fires.
+
+Next days: tomorrow about 15 detections; day after about 23 detections
+Support first. Enforcement last.
+
+ਸਤਰਕ ਰਿਸਕ ਵਿੰਡੋ
+ਅੱਜ ਪਰਾਲੀ ਸਾੜਨ ਦਾ ਖ਼ਤਰਾ ਸਭ ਤੋਂ ਵੱਧ ਇੱਥੇ ਹੈ: Mansa, Hisar, Firozpur, Gurdaspur
+ਟੀਮ 1: Mankhera (8%)
+ਟੀਮ 2: Khaira Kalan (18%)
+ਟੀਮ 3: Chandrawal (9%)
+ਪਹਿਲਾਂ ਮਦਦ, ਸਜ਼ਾ ਬਾਅਦ ਵਿੱਚ। ਕਿਸਾਨ ਨੂੰ ਮਸ਼ੀਨ ਜਾਂ ਡੀਕੰਪੋਜ਼ਰ ਬਾਰੇ ਦੱਸੋ।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

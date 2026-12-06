@@ -1,0 +1,33 @@
+SATARK Risk Window · Rajasthan · Sun 06 Dec 2026
+Expected today: about 59 fire detections. Most in Jodhpur, Jaisalmer, Bikaner, Pali.
+
+Team 1
+  1. Jodhpur · risk 41% · https://maps.google.com/?q=27.4750,72.4250
+  2. Jodhpur · risk 6% · https://maps.google.com/?q=27.4250,72.3250
+  3. Jodhpur · risk 12% · https://maps.google.com/?q=27.3750,72.2250
+Team 2
+  1. Jodhpur · risk 19% · https://maps.google.com/?q=26.7250,73.1750
+  2. near Mathania, Jodhpur · risk 17% · https://maps.google.com/?q=26.5250,72.8750
+Team 3
+  1. near Kheemara, Pali · risk 16% · https://maps.google.com/?q=25.3250,73.2250
+Team 4
+  1. Bikaner · risk 5% · https://maps.google.com/?q=28.3250,73.4250
+Team 5
+  1. near Hanumangarh Town Bazar, Hanumangarh · risk 13% · https://maps.google.com/?q=29.5750,74.3250
+  2. near Surewali, Hanumangarh · risk 5% · https://maps.google.com/?q=29.5750,74.5750
+
+These 9 stops cover about 2% of today's expected fires.
+
+Next days: tomorrow about 45 detections; day after about 47 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Jodhpur, Jaisalmer, Bikaner, Pali
+टीम 1: Jodhpur (41%) → Jodhpur (6%) → Jodhpur (12%)
+टीम 2: Jodhpur (19%) → Mathania (17%)
+टीम 3: Kheemara (16%)
+टीम 4: Bikaner (5%)
+टीम 5: Hanumangarh Town Bazar (13%) → Surewali (5%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
