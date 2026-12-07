@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Mon 07 Dec 2026
+Expected today: about 202 fire detections. Most in Jabalpur, Rewa, Raisen, Sagar.
+
+Team 1
+  1. near Dhigwas, Shivpuri · risk 22% · https://maps.google.com/?q=25.7250,77.9750
+  2. near Kerua, Gwalior · risk 21% · https://maps.google.com/?q=25.7250,78.0750
+  3. near Majholi, Jabalpur · risk 22% · https://maps.google.com/?q=23.5250,79.9250
+  4. near Banka, Umaria · risk 16% · https://maps.google.com/?q=23.6750,80.7250
+Team 2
+  1. Jabalpur · risk 65% · https://maps.google.com/?q=23.2750,79.7250
+  2. near Sukha Bharatpur, Jabalpur · risk 31% · https://maps.google.com/?q=23.2750,79.8250
+  3. near Amahinota, Jabalpur · risk 38% · https://maps.google.com/?q=23.1750,79.8250
+  4. near Kohani Deori, Jabalpur · risk 21% · https://maps.google.com/?q=23.3750,79.8250
+Team 3
+  1. near Khinni, Jabalpur · risk 37% · https://maps.google.com/?q=23.3750,79.9750
+  2. near Agaria Tikaria, Jabalpur · risk 36% · https://maps.google.com/?q=23.3750,80.0750
+  3. near Singhuli, Jabalpur · risk 23% · https://maps.google.com/?q=23.4250,80.2250
+  4. near Talad, Jabalpur · risk 23% · https://maps.google.com/?q=23.5250,80.0250
+Team 4
+  1. near Silgi, Mandla · risk 27% · https://maps.google.com/?q=22.5250,80.3750
+  2. near Jaharmau, Mandla · risk 24% · https://maps.google.com/?q=22.4250,80.3750
+  3. near Khirhani, Jabalpur · risk 27% · https://maps.google.com/?q=23.2750,79.9750
+  4. near Sahajpura, Jabalpur · risk 20% · https://maps.google.com/?q=23.1750,79.7250
+Team 5
+  1. near Baroli, Rewa · risk 66% · https://maps.google.com/?q=24.9750,81.5250
+  2. Rewa · risk 15% · https://maps.google.com/?q=24.9750,81.4250
+  3. Rewa · risk 46% · https://maps.google.com/?q=24.9750,81.7750
+  4. Rewa · risk 15% · https://maps.google.com/?q=24.9750,81.8750
+
+These 20 stops cover about 2% of today's expected fires.
+
+Next days: tomorrow about 202 detections; day after about 207 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Jabalpur, Rewa, Raisen, Sagar
+टीम 1: Dhigwas (22%) → Kerua (21%) → Majholi (22%) → Banka (16%)
+टीम 2: Jabalpur (65%) → Sukha Bharatpur (31%) → Amahinota (38%) → Kohani Deori (21%)
+टीम 3: Khinni (37%) → Agaria Tikaria (36%) → Singhuli (23%) → Talad (23%)
+टीम 4: Silgi (27%) → Jaharmau (24%) → Khirhani (27%) → Sahajpura (20%)
+टीम 5: Baroli (66%) → Rewa (15%) → Rewa (46%) → Rewa (15%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
