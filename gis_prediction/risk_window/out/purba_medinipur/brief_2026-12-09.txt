@@ -1,0 +1,34 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Wed 09 Dec 2026
+Expected today: about 9 fire detections. Most in Pashchim Medinipur.
+
+Team 1
+  1. near Bankura, Pashchim Medinipur · risk 6% · https://maps.google.com/?q=22.2250,87.0250
+  2. near Kultikri, Pashchim Medinipur · risk 5% · https://maps.google.com/?q=22.1750,87.1250
+Team 2
+  1. near Khatnagar, Pashchim Medinipur · risk 5% · https://maps.google.com/?q=22.0250,87.3250
+Team 3
+  1. near Inda, Pashchim Medinipur · risk 7% · https://maps.google.com/?q=22.3250,87.3750
+  2. near Chanserpur, Pashchim Medinipur · risk 5% · https://maps.google.com/?q=22.4250,87.3750
+  3. near Salua Govt Colony, Pashchim Medinipur · risk 5% · https://maps.google.com/?q=22.2250,87.2750
+Team 4
+  1. Pashchim Medinipur · risk 20% · https://maps.google.com/?q=22.6250,87.4250
+  2. near Amritpur, Pashchim Medinipur · risk 13% · https://maps.google.com/?q=22.5250,87.4250
+Team 5
+  1. near Midnapore Dsb, Pashchim Medinipur · risk 42% · https://maps.google.com/?q=22.6750,87.5750
+  2. near Ghatal, Pashchim Medinipur · risk 8% · https://maps.google.com/?q=22.6750,87.6750
+
+These 10 stops cover about 21% of today's expected fires.
+
+Next days: tomorrow about 17 detections; day after about 23 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur
+দল 1: Bankura (6%) → Kultikri (5%)
+দল 2: Khatnagar (5%)
+দল 3: Inda (7%) → Chanserpur (5%) → Salua Govt Colony (5%)
+দল 4: Pashchim Medinipur (20%) → Amritpur (13%)
+দল 5: Midnapore Dsb (42%) → Ghatal (8%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
