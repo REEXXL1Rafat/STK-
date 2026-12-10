@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Thu 10 Dec 2026
+Expected today: about 194 fire detections. Most in Rewa, Raisen, Sagar, Jabalpur.
+
+Team 1
+  1. near Dolaj, Rajgarh · risk 10% · https://maps.google.com/?q=24.0750,76.5750
+  2. near Maharajpur, Gwalior · risk 8% · https://maps.google.com/?q=25.8750,78.2250
+  3. near Bhadona, Datia · risk 7% · https://maps.google.com/?q=25.8250,78.4250
+  4. near Palasur, Burhanpur · risk 7% · https://maps.google.com/?q=21.4750,76.4750
+Team 2
+  1. near Baroda Chhedi, Jabalpur · risk 19% · https://maps.google.com/?q=23.2250,79.7250
+  2. near Sukha Bharatpur, Jabalpur · risk 16% · https://maps.google.com/?q=23.2750,79.8250
+  3. near Amahinota, Jabalpur · risk 7% · https://maps.google.com/?q=23.1750,79.8250
+  4. near Markawara, Jabalpur · risk 8% · https://maps.google.com/?q=23.2250,79.9250
+Team 3
+  1. near Khinni, Jabalpur · risk 13% · https://maps.google.com/?q=23.3750,79.9750
+  2. near Majholi, Jabalpur · risk 7% · https://maps.google.com/?q=23.5250,79.9250
+  3. near Talad, Jabalpur · risk 8% · https://maps.google.com/?q=23.5250,80.0250
+  4. Satna · risk 11% · https://maps.google.com/?q=24.6750,80.9750
+Team 4
+  1. Rewa · risk 21% · https://maps.google.com/?q=24.9750,81.8750
+  2. near Pachokhar, Sidhi · risk 19% · https://maps.google.com/?q=24.4750,81.6750
+  3. near Kakaiya, Mandla · risk 8% · https://maps.google.com/?q=22.4750,80.4750
+  4. near Bamhani, Mandla · risk 18% · https://maps.google.com/?q=22.4750,80.3750
+Team 5
+  1. Rewa · risk 52% · https://maps.google.com/?q=24.9750,81.7750
+  2. near Chak, Rewa · risk 50% · https://maps.google.com/?q=25.0250,81.6750
+  3. Rewa · risk 9% · https://maps.google.com/?q=25.0750,81.5250
+  4. near Baroli, Rewa · risk 48% · https://maps.google.com/?q=24.9750,81.5250
+
+These 20 stops cover about 1% of today's expected fires.
+
+Next days: tomorrow about 196 detections; day after about 200 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Rewa, Raisen, Sagar, Jabalpur
+टीम 1: Dolaj (10%) → Maharajpur (8%) → Bhadona (7%) → Palasur (7%)
+टीम 2: Baroda Chhedi (19%) → Sukha Bharatpur (16%) → Amahinota (7%) → Markawara (8%)
+टीम 3: Khinni (13%) → Majholi (7%) → Talad (8%) → Satna (11%)
+टीम 4: Rewa (21%) → Pachokhar (19%) → Kakaiya (8%) → Bamhani (18%)
+टीम 5: Rewa (52%) → Chak (50%) → Rewa (9%) → Baroli (48%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
