@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Sat 12 Dec 2026
+Expected today: about 189 fire detections. Most in Sagar, Raisen, Chhindwara, Seoni.
+
+Team 1
+  1. near Palasur, Burhanpur · risk 11% · https://maps.google.com/?q=21.4750,76.4750
+  2. near Ghagharla, Burhanpur · risk 10% · https://maps.google.com/?q=21.4750,76.5750
+  3. near Nimbola, Burhanpur · risk 7% · https://maps.google.com/?q=21.3750,76.2750
+  4. near Kutkhedi, Betul · risk 6% · https://maps.google.com/?q=21.9750,78.2750
+Team 2
+  1. Raisen · risk 10% · https://maps.google.com/?q=22.9250,77.5250
+  2. Raisen · risk 6% · https://maps.google.com/?q=22.9750,77.4250
+  3. Betul · risk 6% · https://maps.google.com/?q=21.9750,77.7750
+  4. near Dupada, Shajapur · risk 7% · https://maps.google.com/?q=23.5250,76.1750
+Team 3
+  1. near Ameda, Balaghat · risk 11% · https://maps.google.com/?q=21.4750,80.4750
+  2. near Rampur Baghelan, Satna · risk 6% · https://maps.google.com/?q=24.5250,81.0250
+  3. near Pachokhar, Sidhi · risk 6% · https://maps.google.com/?q=24.4750,81.6750
+  4. near Dolaj, Rajgarh · risk 8% · https://maps.google.com/?q=24.0750,76.5750
+Team 4
+  1. near Bamhani, Mandla · risk 11% · https://maps.google.com/?q=22.4750,80.3750
+  2. near Gandhi Gram, Jabalpur · risk 6% · https://maps.google.com/?q=23.3750,80.0250
+  3. near Sukha Bharatpur, Jabalpur · risk 8% · https://maps.google.com/?q=23.2750,79.7750
+  4. near Banka, Umaria · risk 7% · https://maps.google.com/?q=23.6750,80.7250
+Team 5
+  1. near Chak, Rewa · risk 18% · https://maps.google.com/?q=25.0250,81.6750
+  2. Rewa · risk 11% · https://maps.google.com/?q=24.9750,81.7750
+  3. Rewa · risk 7% · https://maps.google.com/?q=24.9750,81.8750
+  4. near Baroli, Rewa · risk 14% · https://maps.google.com/?q=24.9750,81.5250
+
+These 20 stops cover about 1% of today's expected fires.
+
+Next days: tomorrow about 192 detections; day after about 195 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Sagar, Raisen, Chhindwara, Seoni
+टीम 1: Palasur (11%) → Ghagharla (10%) → Nimbola (7%) → Kutkhedi (6%)
+टीम 2: Raisen (10%) → Raisen (6%) → Betul (6%) → Dupada (7%)
+टीम 3: Ameda (11%) → Rampur Baghelan (6%) → Pachokhar (6%) → Dolaj (8%)
+टीम 4: Bamhani (11%) → Gandhi Gram (6%) → Sukha Bharatpur (8%) → Banka (7%)
+टीम 5: Chak (18%) → Rewa (11%) → Rewa (7%) → Baroli (14%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

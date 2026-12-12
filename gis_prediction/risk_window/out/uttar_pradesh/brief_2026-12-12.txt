@@ -1,0 +1,44 @@
+SATARK Risk Window · Uttar Pradesh · Sat 12 Dec 2026
+Expected today: about 70 fire detections. Most in Chandauli, Ghazipur, Kheri, Ballia.
+
+Team 1
+  1. near Pasahi, Chandauli · risk 65% · https://maps.google.com/?q=25.3250,83.3750
+  2. near Barthara Kalan, Chandauli · risk 13% · https://maps.google.com/?q=25.3250,83.2750
+  3. near Pidkhir, Mirzapur · risk 10% · https://maps.google.com/?q=25.1750,83.1250
+  4. near Asother, Fatehpur · risk 15% · https://maps.google.com/?q=25.7250,80.8750
+Team 2
+  1. Chandauli · risk 70% · https://maps.google.com/?q=25.1250,83.3250
+  2. near Pipriya, Chandauli · risk 43% · https://maps.google.com/?q=25.1250,83.2250
+  3. near Akauni, Chandauli · risk 37% · https://maps.google.com/?q=25.2250,83.2250
+  4. near Lokmanpur, Chandauli · risk 27% · https://maps.google.com/?q=25.2250,83.3750
+Team 3
+  1. near Biraikhurd, Chandauli · risk 33% · https://maps.google.com/?q=25.4250,83.2750
+  2. near Ramgarh So Chandauli, Chandauli · risk 18% · https://maps.google.com/?q=25.4250,83.4250
+  3. near Sauraia, Ghazipur · risk 10% · https://maps.google.com/?q=25.6250,83.3250
+  4. near Shadiabad, Ghazipur · risk 8% · https://maps.google.com/?q=25.6750,83.4250
+Team 4
+  1. near Karamnasa, Chandauli · risk 86% · https://maps.google.com/?q=25.3250,83.4750
+  2. near Deorhi, Ghazipur · risk 65% · https://maps.google.com/?q=25.3250,83.5750
+  3. near Baraura, Ghazipur · risk 25% · https://maps.google.com/?q=25.3750,83.6750
+  4. near Sirkina, Ghazipur · risk 48% · https://maps.google.com/?q=25.4750,83.6250
+Team 5
+  1. near Ramgarh, Ghazipur · risk 64% · https://maps.google.com/?q=25.6250,83.9250
+  2. near Malikpura, Ghazipur · risk 13% · https://maps.google.com/?q=25.6250,83.8250
+  3. near Banarpur, Ghazipur · risk 10% · https://maps.google.com/?q=25.5250,83.8750
+  4. near Durgawati, Ghazipur · risk 47% · https://maps.google.com/?q=25.4250,83.7750
+
+These 20 stops cover about 14% of today's expected fires.
+
+Next days: tomorrow about 113 detections; day after about 181 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Chandauli, Ghazipur, Kheri, Ballia
+टीम 1: Pasahi (65%) → Barthara Kalan (13%) → Pidkhir (10%) → Asother (15%)
+टीम 2: Chandauli (70%) → Pipriya (43%) → Akauni (37%) → Lokmanpur (27%)
+टीम 3: Biraikhurd (33%) → Ramgarh So Chandauli (18%) → Sauraia (10%) → Shadiabad (8%)
+टीम 4: Karamnasa (86%) → Deorhi (65%) → Baraura (25%) → Sirkina (48%)
+टीम 5: Ramgarh (64%) → Malikpura (13%) → Banarpur (10%) → Durgawati (47%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
