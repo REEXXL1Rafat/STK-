@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Sun 13 Dec 2026
+Expected today: about 190 fire detections. Most in Raisen, Sagar, Chhindwara, Seoni.
+
+Team 1
+  1. Raisen · risk 9% · https://maps.google.com/?q=22.9250,77.5250
+  2. Raisen · risk 7% · https://maps.google.com/?q=22.9750,77.4250
+  3. near Ghagharla, Burhanpur · risk 7% · https://maps.google.com/?q=21.4750,76.5750
+  4. near Palasur, Burhanpur · risk 6% · https://maps.google.com/?q=21.4750,76.4750
+Team 2
+  1. near Dolaj, Rajgarh · risk 14% · https://maps.google.com/?q=24.0750,76.5750
+  2. near Dhihala, Shivpuri · risk 8% · https://maps.google.com/?q=25.6750,78.1750
+  3. near Bhadona, Datia · risk 14% · https://maps.google.com/?q=25.8250,78.4250
+  4. near Pipria(Linga), Narsimhapur · risk 7% · https://maps.google.com/?q=22.9750,79.0250
+Team 3
+  1. Jabalpur · risk 30% · https://maps.google.com/?q=23.2750,79.7250
+  2. near Sukha Bharatpur, Jabalpur · risk 12% · https://maps.google.com/?q=23.2750,79.8250
+  3. near Amahinota, Jabalpur · risk 7% · https://maps.google.com/?q=23.1750,79.8250
+  4. near Sahajpura, Jabalpur · risk 8% · https://maps.google.com/?q=23.1750,79.7250
+Team 4
+  1. near Baroli, Rewa · risk 11% · https://maps.google.com/?q=24.9750,81.5250
+  2. near Banka, Umaria · risk 8% · https://maps.google.com/?q=23.6750,80.7250
+  3. near Gandhi Gram, Jabalpur · risk 8% · https://maps.google.com/?q=23.3750,80.0250
+  4. near Markawara, Jabalpur · risk 8% · https://maps.google.com/?q=23.2250,79.9250
+Team 5
+  1. Rewa · risk 12% · https://maps.google.com/?q=24.9750,81.7750
+  2. Rewa · risk 11% · https://maps.google.com/?q=24.9750,81.8750
+  3. near Bamhani, Mandla · risk 9% · https://maps.google.com/?q=22.4750,80.3750
+  4. near Jamada, Narsimhapur · risk 9% · https://maps.google.com/?q=22.8750,78.7750
+
+These 20 stops cover about 1% of today's expected fires.
+
+Next days: tomorrow about 192 detections; day after about 197 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Raisen, Sagar, Chhindwara, Seoni
+टीम 1: Raisen (9%) → Raisen (7%) → Ghagharla (7%) → Palasur (6%)
+टीम 2: Dolaj (14%) → Dhihala (8%) → Bhadona (14%) → Pipria(Linga) (7%)
+टीम 3: Jabalpur (30%) → Sukha Bharatpur (12%) → Amahinota (7%) → Sahajpura (8%)
+टीम 4: Baroli (11%) → Banka (8%) → Gandhi Gram (8%) → Markawara (8%)
+टीम 5: Rewa (12%) → Rewa (11%) → Bamhani (9%) → Jamada (9%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
