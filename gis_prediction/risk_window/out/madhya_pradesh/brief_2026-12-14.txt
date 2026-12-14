@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Mon 14 Dec 2026
+Expected today: about 191 fire detections. Most in Raisen, Sagar, Chhindwara, Rewa.
+
+Team 1
+  1. near Sitapur, Datia · risk 19% · https://maps.google.com/?q=25.7750,78.4250
+  2. near Uchad, Datia · risk 18% · https://maps.google.com/?q=25.8750,78.4750
+  3. near Dolaj, Rajgarh · risk 13% · https://maps.google.com/?q=24.0750,76.5750
+  4. near Barkheda R.S, Raisen · risk 13% · https://maps.google.com/?q=22.9250,77.6250
+Team 2
+  1. near Jamada, Narsimhapur · risk 16% · https://maps.google.com/?q=22.8750,78.7750
+  2. near Heerapur, Narsimhapur · risk 12% · https://maps.google.com/?q=22.7750,78.8750
+  3. near Pipria(Linga), Narsimhapur · risk 15% · https://maps.google.com/?q=22.9750,79.0250
+  4. near Banwari, Narsimhapur · risk 11% · https://maps.google.com/?q=22.9250,78.6250
+Team 3
+  1. near Bamhani, Mandla · risk 16% · https://maps.google.com/?q=22.4750,80.3750
+  2. near Gandhi Gram, Jabalpur · risk 11% · https://maps.google.com/?q=23.3750,80.0250
+  3. near Ghatpandrai, Narsimhapur · risk 15% · https://maps.google.com/?q=22.9750,79.2750
+  4. Raisen · risk 15% · https://maps.google.com/?q=22.9250,77.5250
+Team 4
+  1. Jabalpur · risk 25% · https://maps.google.com/?q=23.2750,79.7250
+  2. near Sukha Bharatpur, Jabalpur · risk 18% · https://maps.google.com/?q=23.2750,79.8250
+  3. near Sahajpura, Jabalpur · risk 21% · https://maps.google.com/?q=23.1750,79.7250
+  4. near Surwari, Narsimhapur · risk 16% · https://maps.google.com/?q=22.9250,79.3750
+Team 5
+  1. Rewa · risk 60% · https://maps.google.com/?q=24.9750,81.7750
+  2. Rewa · risk 28% · https://maps.google.com/?q=24.9750,81.8750
+  3. near Chak, Rewa · risk 55% · https://maps.google.com/?q=25.0250,81.6750
+  4. near Baroli, Rewa · risk 20% · https://maps.google.com/?q=24.9750,81.5250
+
+These 20 stops cover about 1% of today's expected fires.
+
+Next days: tomorrow about 193 detections; day after about 197 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Raisen, Sagar, Chhindwara, Rewa
+टीम 1: Sitapur (19%) → Uchad (18%) → Dolaj (13%) → Barkheda R.S (13%)
+टीम 2: Jamada (16%) → Heerapur (12%) → Pipria(Linga) (15%) → Banwari (11%)
+टीम 3: Bamhani (16%) → Gandhi Gram (11%) → Ghatpandrai (15%) → Raisen (15%)
+टीम 4: Jabalpur (25%) → Sukha Bharatpur (18%) → Sahajpura (21%) → Surwari (16%)
+टीम 5: Rewa (60%) → Rewa (28%) → Chak (55%) → Baroli (20%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
