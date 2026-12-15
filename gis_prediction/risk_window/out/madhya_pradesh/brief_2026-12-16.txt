@@ -1,0 +1,42 @@
+SATARK Risk Window · Madhya Pradesh · Wed 16 Dec 2026
+Expected today: about 187 fire detections. Most in Sagar, Raisen, Chhindwara, Seoni.
+
+Team 1
+  1. Sehore · risk 10% · https://maps.google.com/?q=22.8750,77.7250
+  2. near Jamada, Narsimhapur · risk 8% · https://maps.google.com/?q=22.8750,78.7750
+  3. near Heerapur, Narsimhapur · risk 6% · https://maps.google.com/?q=22.7750,78.8750
+Team 2
+  1. Rewa · risk 13% · https://maps.google.com/?q=24.9750,81.8750
+  2. near Bhadona, Datia · risk 13% · https://maps.google.com/?q=25.8250,78.4250
+  3. near Dolaj, Rajgarh · risk 7% · https://maps.google.com/?q=24.0750,76.5750
+Team 3
+  1. near Karakbel, Narsimhapur · risk 9% · https://maps.google.com/?q=22.9750,79.3250
+  2. near Chandankheda, Narsimhapur · risk 6% · https://maps.google.com/?q=22.9750,79.4250
+  3. near Suatala, Narsimhapur · risk 5% · https://maps.google.com/?q=23.1250,79.0250
+  4. Jabalpur · risk 7% · https://maps.google.com/?q=23.2750,79.7250
+Team 4
+  1. near Bahela, Balaghat · risk 8% · https://maps.google.com/?q=21.4250,80.5250
+  2. near Pathargaon, Balaghat · risk 7% · https://maps.google.com/?q=21.4750,80.4250
+  3. near Dhenko, Mandla · risk 6% · https://maps.google.com/?q=22.4750,80.3250
+  4. near Sukha Bharatpur, Jabalpur · risk 5% · https://maps.google.com/?q=23.2750,79.8250
+Team 5
+  1. Rewa · risk 14% · https://maps.google.com/?q=24.9750,81.7750
+  2. near Chak, Rewa · risk 13% · https://maps.google.com/?q=25.0250,81.6750
+  3. Rewa · risk 6% · https://maps.google.com/?q=25.1250,81.5750
+  4. near Baroli, Rewa · risk 10% · https://maps.google.com/?q=24.9750,81.5250
+
+These 18 stops cover about 1% of today's expected fires.
+
+Next days: tomorrow about 189 detections; day after about 192 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Sagar, Raisen, Chhindwara, Seoni
+टीम 1: Sehore (10%) → Jamada (8%) → Heerapur (6%)
+टीम 2: Rewa (13%) → Bhadona (13%) → Dolaj (7%)
+टीम 3: Karakbel (9%) → Chandankheda (6%) → Suatala (5%) → Jabalpur (7%)
+टीम 4: Bahela (8%) → Pathargaon (7%) → Dhenko (6%) → Sukha Bharatpur (5%)
+टीम 5: Rewa (14%) → Chak (13%) → Rewa (6%) → Baroli (10%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
