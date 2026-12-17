@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Thu 17 Dec 2026
+Expected today: about 186 fire detections. Most in Sagar, Raisen, Chhindwara, Seoni.
+
+Team 1
+  1. near Ghatwa, Barwani · risk 9% · https://maps.google.com/?q=22.0750,75.3250
+  2. near Kodariya, Indore · risk 7% · https://maps.google.com/?q=22.5250,75.7750
+  3. near Nataram, Mandsaur · risk 7% · https://maps.google.com/?q=24.0750,75.3250
+  4. near Bahela, Balaghat · risk 8% · https://maps.google.com/?q=21.4250,80.5250
+Team 2
+  1. Sehore · risk 19% · https://maps.google.com/?q=22.8750,77.7250
+  2. near Rampura, Narsimhapur · risk 7% · https://maps.google.com/?q=22.9750,78.6250
+  3. near Khedlibazar, Betul · risk 7% · https://maps.google.com/?q=21.9250,78.3250
+  4. near Goharganj, Betul · risk 8% · https://maps.google.com/?q=22.0250,77.6750
+Team 3
+  1. near Bhadona, Datia · risk 26% · https://maps.google.com/?q=25.8250,78.4250
+  2. near Erai, Datia · risk 11% · https://maps.google.com/?q=25.7250,78.3250
+  3. near Baroda Chhedi, Jabalpur · risk 9% · https://maps.google.com/?q=23.2250,79.7250
+  4. near Jamada, Narsimhapur · risk 12% · https://maps.google.com/?q=22.8750,78.7750
+Team 4
+  1. near Heerapur, Narsimhapur · risk 10% · https://maps.google.com/?q=22.7750,78.8750
+  2. near Bohani, Narsimhapur · risk 8% · https://maps.google.com/?q=22.9250,78.8750
+  3. near Rehatwara, Narsimhapur · risk 10% · https://maps.google.com/?q=22.9250,78.9750
+  4. near Surwari, Narsimhapur · risk 9% · https://maps.google.com/?q=22.9250,79.3750
+Team 5
+  1. near Chak, Rewa · risk 25% · https://maps.google.com/?q=25.0250,81.6750
+  2. Rewa · risk 22% · https://maps.google.com/?q=24.9750,81.7750
+  3. Rewa · risk 13% · https://maps.google.com/?q=24.9750,81.8750
+  4. near Baroli, Rewa · risk 12% · https://maps.google.com/?q=24.9750,81.5250
+
+These 20 stops cover about 1% of today's expected fires.
+
+Next days: tomorrow about 188 detections; day after about 191 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Sagar, Raisen, Chhindwara, Seoni
+टीम 1: Ghatwa (9%) → Kodariya (7%) → Nataram (7%) → Bahela (8%)
+टीम 2: Sehore (19%) → Rampura (7%) → Khedlibazar (7%) → Goharganj (8%)
+टीम 3: Bhadona (26%) → Erai (11%) → Baroda Chhedi (9%) → Jamada (12%)
+टीम 4: Heerapur (10%) → Bohani (8%) → Rehatwara (10%) → Surwari (9%)
+टीम 5: Chak (25%) → Rewa (22%) → Rewa (13%) → Baroli (12%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

@@ -1,0 +1,33 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Thu 17 Dec 2026
+Expected today: about 11 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Uttar Ranibarh, Pashchim Medinipur · risk 17% · https://maps.google.com/?q=21.9250,87.3250
+Team 2
+  1. near Thakurchak, Pashchim Medinipur · risk 38% · https://maps.google.com/?q=22.0250,87.3750
+  2. near Kajlagarh, Purba Medinipur · risk 30% · https://maps.google.com/?q=22.0250,87.4750
+  3. near Bakhrabad, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.1250,87.3750
+Team 3
+  1. near Khar, Purba Medinipur · risk 16% · https://maps.google.com/?q=21.9250,87.5250
+  2. near Renjura, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=21.9250,87.4250
+Team 4
+  1. near Kalyanpur Tentulmuri, Purba Medinipur · risk 7% · https://maps.google.com/?q=21.8250,87.4750
+Team 5
+  1. near Midnapore Dsb, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.6750,87.5250
+  2. Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.6750,87.6250
+
+These 9 stops cover about 34% of today's expected fires.
+
+Next days: tomorrow about 11 detections; day after about 65 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Uttar Ranibarh (17%)
+দল 2: Thakurchak (38%) → Kajlagarh (30%) → Bakhrabad (9%)
+দল 3: Khar (16%) → Renjura (9%)
+দল 4: Kalyanpur Tentulmuri (7%)
+দল 5: Midnapore Dsb (9%) → Pashchim Medinipur (9%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
