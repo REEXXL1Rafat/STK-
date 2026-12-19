@@ -1,0 +1,44 @@
+SATARK Risk Window · Madhya Pradesh · Sat 19 Dec 2026
+Expected today: about 186 fire detections. Most in Sagar, Raisen, Chhindwara, Shivpuri.
+
+Team 1
+  1. near Jamada, Narsimhapur · risk 11% · https://maps.google.com/?q=22.8750,78.7750
+  2. near Gadarwarars, Narsimhapur · risk 8% · https://maps.google.com/?q=22.9750,78.7750
+  3. Sehore · risk 10% · https://maps.google.com/?q=22.8750,77.7250
+  4. near Kodariya, Indore · risk 8% · https://maps.google.com/?q=22.5250,75.7750
+Team 2
+  1. near Bhadona, Datia · risk 30% · https://maps.google.com/?q=25.8250,78.4250
+  2. near Erai, Datia · risk 12% · https://maps.google.com/?q=25.7250,78.3250
+  3. near Lamkana, Shivpuri · risk 10% · https://maps.google.com/?q=25.6750,78.2250
+  4. near Heerapur, Narsimhapur · risk 14% · https://maps.google.com/?q=22.7750,78.8750
+Team 3
+  1. near Rehatwara, Narsimhapur · risk 14% · https://maps.google.com/?q=22.9250,78.9750
+  2. near Bohani, Narsimhapur · risk 8% · https://maps.google.com/?q=22.9250,78.8750
+  3. near Chawarpatha, Narsimhapur · risk 9% · https://maps.google.com/?q=23.0250,78.9750
+  4. near Karakbel, Narsimhapur · risk 13% · https://maps.google.com/?q=22.9750,79.3250
+Team 4
+  1. near Dhenko, Mandla · risk 11% · https://maps.google.com/?q=22.4750,80.3250
+  2. near Sarra, Narsimhapur · risk 9% · https://maps.google.com/?q=23.0250,79.5250
+  3. near Bedu, Narsimhapur · risk 10% · https://maps.google.com/?q=22.9250,79.4250
+  4. near Baroda Chhedi, Jabalpur · risk 9% · https://maps.google.com/?q=23.2250,79.7250
+Team 5
+  1. near Chak, Rewa · risk 15% · https://maps.google.com/?q=25.0250,81.6750
+  2. Rewa · risk 14% · https://maps.google.com/?q=24.9750,81.7750
+  3. Rewa · risk 10% · https://maps.google.com/?q=24.9750,81.8750
+  4. near Baroli, Rewa · risk 12% · https://maps.google.com/?q=24.9750,81.5250
+
+These 20 stops cover about 1% of today's expected fires.
+
+Next days: tomorrow about 188 detections
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Sagar, Raisen, Chhindwara, Shivpuri
+टीम 1: Jamada (11%) → Gadarwarars (8%) → Sehore (10%) → Kodariya (8%)
+टीम 2: Bhadona (30%) → Erai (12%) → Lamkana (10%) → Heerapur (14%)
+टीम 3: Rehatwara (14%) → Bohani (8%) → Chawarpatha (9%) → Karakbel (13%)
+टीम 4: Dhenko (11%) → Sarra (9%) → Bedu (10%) → Baroda Chhedi (9%)
+टीम 5: Chak (15%) → Rewa (14%) → Rewa (10%) → Baroli (12%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
