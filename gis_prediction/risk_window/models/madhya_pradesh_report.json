@@ -10,7 +10,7 @@
  ],
  "test_season": 2025,
  "cells": 7512,
- "static_cells_ignored": 182,
+ "static_cells_ignored": 183,
  "extra_signals": [
   "festival",
   "modis"
@@ -195,7 +195,7 @@
  "district_totals": {
   "model_mae": 1517.5438652522303,
   "yesterday_mae": 7.648362636566162,
-  "model_corr": 0.6902905354979626
+  "model_corr": 0.6902905354979623
  },
  "calibration": [
   {
@@ -838,5 +838,5 @@
    "persist_catch": 0.1388888955116272
   }
  ],
- "generated": "2026-12-13"
+ "generated": "2026-12-20"
 }

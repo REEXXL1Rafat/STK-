@@ -1,0 +1,42 @@
+SATARK Risk Window · Madhya Pradesh · Sun 20 Dec 2026
+Expected today: about 185 fire detections. Most in Sagar, Raisen, Shivpuri, Chhindwara.
+
+Team 1
+  1. Sehore · risk 8% · https://maps.google.com/?q=22.8750,77.7250
+  2. Dewas · risk 8% · https://maps.google.com/?q=22.8250,76.7750
+  3. near Katkut, East Nimar · risk 6% · https://maps.google.com/?q=22.2250,76.1250
+  4. near Kodariya, Indore · risk 7% · https://maps.google.com/?q=22.5250,75.7750
+Team 2
+  1. near Bhadona, Datia · risk 30% · https://maps.google.com/?q=25.8250,78.4250
+  2. near Lanch, Gwalior · risk 6% · https://maps.google.com/?q=25.9250,78.4750
+  3. near Erai, Datia · risk 15% · https://maps.google.com/?q=25.7250,78.3250
+  4. near Orina, Shivpuri · risk 13% · https://maps.google.com/?q=25.7250,78.2250
+Team 3
+  1. near Heerapur, Narsimhapur · risk 9% · https://maps.google.com/?q=22.7750,78.8750
+  2. near Deedhori, Narsimhapur · risk 6% · https://maps.google.com/?q=22.8750,78.8250
+  3. near Khulri, Narsimhapur · risk 8% · https://maps.google.com/?q=22.9750,78.9250
+  4. near Piparpani, Narsimhapur · risk 7% · https://maps.google.com/?q=23.0250,78.6250
+Team 4
+  1. near Karakbel, Narsimhapur · risk 10% · https://maps.google.com/?q=22.9750,79.3250
+  2. near Bedu, Narsimhapur · risk 8% · https://maps.google.com/?q=22.9250,79.4250
+  3. near Sukha Bharatpur, Jabalpur · risk 6% · https://maps.google.com/?q=23.2750,79.8250
+  4. near Dhenko, Mandla · risk 7% · https://maps.google.com/?q=22.4750,80.3250
+Team 5
+  1. Rewa · risk 10% · https://maps.google.com/?q=24.9750,81.7750
+  2. Rewa · risk 7% · https://maps.google.com/?q=24.9750,81.8750
+  3. near Chak, Rewa · risk 9% · https://maps.google.com/?q=25.0250,81.6750
+  4. near Baroli, Rewa · risk 8% · https://maps.google.com/?q=24.9750,81.5250
+
+These 20 stops cover about 1% of today's expected fires.
+Support first. Enforcement last.
+
+सतर्क रिस्क विंडो
+आज पराली जलाने का खतरा सबसे ज़्यादा यहाँ है: Sagar, Raisen, Shivpuri, Chhindwara
+टीम 1: Sehore (8%) → Dewas (8%) → Katkut (6%) → Kodariya (7%)
+टीम 2: Bhadona (30%) → Lanch (6%) → Erai (15%) → Orina (13%)
+टीम 3: Heerapur (9%) → Deedhori (6%) → Khulri (8%) → Piparpani (7%)
+टीम 4: Karakbel (10%) → Bedu (8%) → Sukha Bharatpur (6%) → Dhenko (7%)
+टीम 5: Rewa (10%) → Rewa (7%) → Chak (9%) → Baroli (8%)
+पहले मदद, सज़ा बाद में। किसान को मशीन या डीकंपोज़र के बारे में बताइए।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.

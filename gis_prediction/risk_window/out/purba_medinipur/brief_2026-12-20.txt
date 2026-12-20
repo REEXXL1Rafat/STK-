@@ -1,0 +1,44 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Sun 20 Dec 2026
+Expected today: about 30 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Barangi, Pashchim Medinipur · risk 20% · https://maps.google.com/?q=21.8250,87.3250
+  2. Pashchim Medinipur · risk 13% · https://maps.google.com/?q=22.1750,87.0750
+  3. Pashchim Medinipur · risk 14% · https://maps.google.com/?q=22.2250,86.9750
+  4. Pashchim Medinipur · risk 12% · https://maps.google.com/?q=22.6250,86.9250
+Team 2
+  1. near Tarua, Pashchim Medinipur · risk 41% · https://maps.google.com/?q=22.1250,87.3250
+  2. near Fulgeria, Pashchim Medinipur · risk 11% · https://maps.google.com/?q=22.2250,87.3250
+  3. near Kultikri, Pashchim Medinipur · risk 22% · https://maps.google.com/?q=22.1750,87.1750
+  4. near Keshiary, Pashchim Medinipur · risk 31% · https://maps.google.com/?q=22.0750,87.2250
+Team 3
+  1. near Kajlagarh, Purba Medinipur · risk 45% · https://maps.google.com/?q=22.0250,87.4750
+  2. near Khar, Purba Medinipur · risk 33% · https://maps.google.com/?q=21.9250,87.5250
+  3. near Siyalsai, Pashchim Medinipur · risk 18% · https://maps.google.com/?q=21.8750,87.4250
+  4. near Kotepada, Pashchim Medinipur · risk 30% · https://maps.google.com/?q=21.9750,87.3250
+Team 4
+  1. near Jhanjianankar, Pashchim Medinipur · risk 25% · https://maps.google.com/?q=22.1750,87.4250
+  2. near Madpur, Pashchim Medinipur · risk 18% · https://maps.google.com/?q=22.3250,87.4250
+  3. near Ballichak, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.3250,87.5250
+  4. near Chanserpur, Pashchim Medinipur · risk 25% · https://maps.google.com/?q=22.4250,87.4250
+Team 5
+  1. Pashchim Medinipur · risk 21% · https://maps.google.com/?q=22.6750,87.6250
+  2. near Midnapore Dsb, Pashchim Medinipur · risk 11% · https://maps.google.com/?q=22.6750,87.5250
+  3. near Harishchak, Hugli · risk 18% · https://maps.google.com/?q=22.6750,87.8750
+  4. near Chhatri, Purba Medinipur · risk 11% · https://maps.google.com/?q=21.8250,87.5750
+
+These 20 stops cover about 18% of today's expected fires.
+
+Next days: tomorrow about 20 detections; day after about 22 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Barangi (20%) → Pashchim Medinipur (13%) → Pashchim Medinipur (14%) → Pashchim Medinipur (12%)
+দল 2: Tarua (41%) → Fulgeria (11%) → Kultikri (22%) → Keshiary (31%)
+দল 3: Kajlagarh (45%) → Khar (33%) → Siyalsai (18%) → Kotepada (30%)
+দল 4: Jhanjianankar (25%) → Madpur (18%) → Ballichak (9%) → Chanserpur (25%)
+দল 5: Pashchim Medinipur (21%) → Midnapore Dsb (11%) → Harishchak (18%) → Chhatri (11%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
