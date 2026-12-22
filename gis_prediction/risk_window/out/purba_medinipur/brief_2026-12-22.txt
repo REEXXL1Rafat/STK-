@@ -1,0 +1,38 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Tue 22 Dec 2026
+Expected today: about 10 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Kultikri, Pashchim Medinipur · risk 17% · https://maps.google.com/?q=22.1250,87.1750
+  2. Pashchim Medinipur · risk 6% · https://maps.google.com/?q=22.2250,86.9750
+Team 2
+  1. near Tarua, Pashchim Medinipur · risk 14% · https://maps.google.com/?q=22.1250,87.3250
+  2. near Angua, Pashchim Medinipur · risk 7% · https://maps.google.com/?q=21.8750,87.2750
+  3. near Kalyanpur Tentulmuri, Purba Medinipur · risk 6% · https://maps.google.com/?q=21.8250,87.4750
+Team 3
+  1. near Kotepada, Pashchim Medinipur · risk 20% · https://maps.google.com/?q=21.9750,87.3250
+  2. near Khakurda, Pashchim Medinipur · risk 17% · https://maps.google.com/?q=22.0250,87.4250
+  3. near Renjura, Pashchim Medinipur · risk 12% · https://maps.google.com/?q=21.9250,87.4250
+  4. near Khar, Purba Medinipur · risk 12% · https://maps.google.com/?q=21.9250,87.5250
+Team 4
+  1. near Birbira, Pashchim Medinipur · risk 10% · https://maps.google.com/?q=22.2250,87.4250
+  2. near Inda, Pashchim Medinipur · risk 8% · https://maps.google.com/?q=22.3250,87.3750
+  3. near Madpur, Pashchim Medinipur · risk 5% · https://maps.google.com/?q=22.3750,87.4750
+Team 5
+  1. Pashchim Medinipur · risk 17% · https://maps.google.com/?q=22.6750,87.6250
+  2. Pashchim Medinipur · risk 6% · https://maps.google.com/?q=22.4750,87.4750
+
+These 14 stops cover about 17% of today's expected fires.
+
+Next days: tomorrow about 18 detections; day after about 34 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Kultikri (17%) → Pashchim Medinipur (6%)
+দল 2: Tarua (14%) → Angua (7%) → Kalyanpur Tentulmuri (6%)
+দল 3: Kotepada (20%) → Khakurda (17%) → Renjura (12%) → Khar (12%)
+দল 4: Birbira (10%) → Inda (8%) → Madpur (5%)
+দল 5: Pashchim Medinipur (17%) → Pashchim Medinipur (6%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
