@@ -1,0 +1,39 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Wed 23 Dec 2026
+Expected today: about 6 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Kultikri, Pashchim Medinipur · risk 24% · https://maps.google.com/?q=22.1250,87.1750
+  2. near Bankura, Pashchim Medinipur · risk 6% · https://maps.google.com/?q=22.2250,87.0750
+  3. Pashchim Medinipur · risk 6% · https://maps.google.com/?q=22.2250,86.9750
+  4. near Salua Govt Colony, Pashchim Medinipur · risk 6% · https://maps.google.com/?q=22.2250,87.2750
+Team 2
+  1. near Phandar, Pashchim Medinipur · risk 43% · https://maps.google.com/?q=22.0750,87.3250
+  2. near Kotepada, Pashchim Medinipur · risk 43% · https://maps.google.com/?q=21.9750,87.3250
+  3. near Angua, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=21.8750,87.2750
+  4. near Bahurupa, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.1750,87.3750
+Team 3
+  1. near Khakurda, Pashchim Medinipur · risk 28% · https://maps.google.com/?q=22.0250,87.4250
+  2. near Renjura, Pashchim Medinipur · risk 6% · https://maps.google.com/?q=21.9250,87.4250
+  3. near Khar, Purba Medinipur · risk 15% · https://maps.google.com/?q=21.9250,87.5250
+  4. near Inda, Pashchim Medinipur · risk 6% · https://maps.google.com/?q=22.3250,87.3750
+Team 4
+  1. near Kalyanpur Tentulmuri, Purba Medinipur · risk 7% · https://maps.google.com/?q=21.8250,87.4750
+Team 5
+  1. near Harishchak, Hugli · risk 10% · https://maps.google.com/?q=22.6750,87.8750
+  2. Pashchim Medinipur · risk 8% · https://maps.google.com/?q=22.6750,87.6250
+
+These 15 stops cover about 18% of today's expected fires.
+
+Next days: tomorrow about 15 detections; day after about 17 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Kultikri (24%) → Bankura (6%) → Pashchim Medinipur (6%) → Salua Govt Colony (6%)
+দল 2: Phandar (43%) → Kotepada (43%) → Angua (9%) → Bahurupa (9%)
+দল 3: Khakurda (28%) → Renjura (6%) → Khar (15%) → Inda (6%)
+দল 4: Kalyanpur Tentulmuri (7%)
+দল 5: Harishchak (10%) → Pashchim Medinipur (8%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
