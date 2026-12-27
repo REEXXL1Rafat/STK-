@@ -1,0 +1,38 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Sun 27 Dec 2026
+Expected today: about 7 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Amda, Pashchim Medinipur · risk 13% · https://maps.google.com/?q=22.1250,87.2250
+  2. near Kultikri, Pashchim Medinipur · risk 8% · https://maps.google.com/?q=22.1750,87.1250
+Team 2
+  1. near Dhangarpara, Pashchim Medinipur · risk 38% · https://maps.google.com/?q=22.0250,87.2750
+  2. near Dantan, Pashchim Medinipur · risk 17% · https://maps.google.com/?q=21.9250,87.2750
+  3. near Jenkapur, Pashchim Medinipur · risk 35% · https://maps.google.com/?q=21.9250,87.3750
+Team 3
+  1. near Baharadari, Pashchim Medinipur · risk 11% · https://maps.google.com/?q=22.2750,87.3750
+  2. near Bahurupa, Pashchim Medinipur · risk 10% · https://maps.google.com/?q=22.1750,87.3750
+  3. near Salua Govt Colony, Pashchim Medinipur · risk 7% · https://maps.google.com/?q=22.2250,87.2750
+Team 4
+  1. near Akanda, Pashchim Medinipur · risk 29% · https://maps.google.com/?q=22.0750,87.3750
+  2. near Kajlagarh, Purba Medinipur · risk 8% · https://maps.google.com/?q=22.0250,87.4750
+  3. near Kalasbarh, Pashchim Medinipur · risk 10% · https://maps.google.com/?q=22.1750,87.4750
+Team 5
+  1. near Barangi, Pashchim Medinipur · risk 16% · https://maps.google.com/?q=21.8250,87.3250
+  2. near Kalyanpur Tentulmuri, Purba Medinipur · risk 7% · https://maps.google.com/?q=21.8250,87.4750
+  3. near Khar, Purba Medinipur · risk 6% · https://maps.google.com/?q=21.9250,87.5250
+
+These 14 stops cover about 19% of today's expected fires.
+
+Next days: tomorrow about 17 detections; day after about 21 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Amda (13%) → Kultikri (8%)
+দল 2: Dhangarpara (38%) → Dantan (17%) → Jenkapur (35%)
+দল 3: Baharadari (11%) → Bahurupa (10%) → Salua Govt Colony (7%)
+দল 4: Akanda (29%) → Kajlagarh (8%) → Kalasbarh (10%)
+দল 5: Barangi (16%) → Kalyanpur Tentulmuri (7%) → Khar (6%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
