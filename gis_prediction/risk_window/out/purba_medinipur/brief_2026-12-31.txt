@@ -1,0 +1,38 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Thu 31 Dec 2026
+Expected today: about 20 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Kultikri, Pashchim Medinipur · risk 27% · https://maps.google.com/?q=22.1750,87.1750
+  2. Pashchim Medinipur · risk 8% · https://maps.google.com/?q=22.1750,87.0750
+  3. Pashchim Medinipur · risk 8% · https://maps.google.com/?q=22.2250,86.9750
+Team 2
+  1. near Dhalbelun, Pashchim Medinipur · risk 39% · https://maps.google.com/?q=22.0750,87.2750
+  2. near Akanda, Pashchim Medinipur · risk 27% · https://maps.google.com/?q=22.0750,87.3750
+  3. near Keshrambha, Pashchim Medinipur · risk 33% · https://maps.google.com/?q=21.9750,87.3750
+  4. near Tararui, Pashchim Medinipur · risk 29% · https://maps.google.com/?q=21.9750,87.2750
+Team 3
+  1. near Bahurupa, Pashchim Medinipur · risk 10% · https://maps.google.com/?q=22.1750,87.3750
+  2. near Salua Govt Colony, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.2250,87.2750
+Team 4
+  1. near Inda, Pashchim Medinipur · risk 16% · https://maps.google.com/?q=22.3250,87.3750
+Team 5
+  1. near Barangi, Pashchim Medinipur · risk 25% · https://maps.google.com/?q=21.8250,87.3250
+  2. near Bartana, Purba Medinipur · risk 23% · https://maps.google.com/?q=21.8750,87.4750
+  3. near Lalat, Pashchim Medinipur · risk 8% · https://maps.google.com/?q=21.9750,87.4750
+  4. near Erenda, Purba Medinipur · risk 9% · https://maps.google.com/?q=21.9250,87.5750
+
+These 14 stops cover about 33% of today's expected fires.
+
+Next days: tomorrow about 16 detections; day after about 15 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Kultikri (27%) → Pashchim Medinipur (8%) → Pashchim Medinipur (8%)
+দল 2: Dhalbelun (39%) → Akanda (27%) → Keshrambha (33%) → Tararui (29%)
+দল 3: Bahurupa (10%) → Salua Govt Colony (9%)
+দল 4: Inda (16%)
+দল 5: Barangi (25%) → Bartana (23%) → Lalat (8%) → Erenda (9%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
