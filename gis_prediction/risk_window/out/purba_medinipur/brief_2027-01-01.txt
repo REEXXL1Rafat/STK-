@@ -1,0 +1,41 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Fri 01 Jan 2027
+Expected today: about 27 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Dhangarpara, Pashchim Medinipur · risk 41% · https://maps.google.com/?q=22.0250,87.2750
+  2. near Amda, Pashchim Medinipur · risk 20% · https://maps.google.com/?q=22.1250,87.2250
+  3. near Kultikri, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.1750,87.1250
+  4. Pashchim Medinipur · risk 7% · https://maps.google.com/?q=22.2250,86.9750
+Team 2
+  1. near Barangi, Pashchim Medinipur · risk 39% · https://maps.google.com/?q=21.8250,87.3250
+  2. near Khagda, Purba Medinipur · risk 6% · https://maps.google.com/?q=21.7750,87.5750
+  3. near Fulgeria, Pashchim Medinipur · risk 9% · https://maps.google.com/?q=22.2250,87.3250
+  4. near Uttar Dumurkhola, Pashchim Medinipur · risk 7% · https://maps.google.com/?q=22.2250,87.2250
+Team 3
+  1. near Inda, Pashchim Medinipur · risk 12% · https://maps.google.com/?q=22.3250,87.3750
+Team 4
+  1. near Uttar Ranibarh, Pashchim Medinipur · risk 48% · https://maps.google.com/?q=21.9250,87.3250
+  2. near Renjura, Pashchim Medinipur · risk 10% · https://maps.google.com/?q=21.9250,87.4250
+  3. near Khar, Purba Medinipur · risk 21% · https://maps.google.com/?q=21.9250,87.5250
+  4. near Kalyanpur Tentulmuri, Purba Medinipur · risk 7% · https://maps.google.com/?q=21.8250,87.4750
+Team 5
+  1. near Akanda, Pashchim Medinipur · risk 24% · https://maps.google.com/?q=22.0750,87.3750
+  2. near Kajlagarh, Purba Medinipur · risk 16% · https://maps.google.com/?q=22.0250,87.4750
+  3. near Kalasbarh, Pashchim Medinipur · risk 11% · https://maps.google.com/?q=22.1750,87.4750
+  4. near Pingla, Pashchim Medinipur · risk 5% · https://maps.google.com/?q=22.2750,87.5750
+
+These 17 stops cover about 24% of today's expected fires.
+
+Next days: tomorrow about 25 detections; day after about 29 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Dhangarpara (41%) → Amda (20%) → Kultikri (9%) → Pashchim Medinipur (7%)
+দল 2: Barangi (39%) → Khagda (6%) → Fulgeria (9%) → Uttar Dumurkhola (7%)
+দল 3: Inda (12%)
+দল 4: Uttar Ranibarh (48%) → Renjura (10%) → Khar (21%) → Kalyanpur Tentulmuri (7%)
+দল 5: Akanda (24%) → Kajlagarh (16%) → Kalasbarh (11%) → Pingla (5%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
