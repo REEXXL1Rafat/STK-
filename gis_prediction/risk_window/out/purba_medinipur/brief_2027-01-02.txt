@@ -1,0 +1,42 @@
+SATARK Risk Window · Purba Medinipur (Kolaghat pilot) · Sat 02 Jan 2027
+Expected today: about 12 fire detections. Most in Pashchim Medinipur, Purba Medinipur.
+
+Team 1
+  1. near Bankura, Pashchim Medinipur · risk 31% · https://maps.google.com/?q=22.2750,87.0250
+  2. near Aguiboni, Pashchim Medinipur · risk 7% · https://maps.google.com/?q=22.2750,86.9250
+  3. Pashchim Medinipur · risk 10% · https://maps.google.com/?q=22.1750,87.0750
+  4. near Kultikri, Pashchim Medinipur · risk 16% · https://maps.google.com/?q=22.1250,87.1750
+Team 2
+  1. near Dhalbelun, Pashchim Medinipur · risk 58% · https://maps.google.com/?q=22.0750,87.2750
+  2. near Akanda, Pashchim Medinipur · risk 26% · https://maps.google.com/?q=22.0750,87.3750
+  3. near Keshrambha, Pashchim Medinipur · risk 17% · https://maps.google.com/?q=21.9750,87.3750
+  4. near Tararui, Pashchim Medinipur · risk 36% · https://maps.google.com/?q=21.9750,87.2750
+Team 3
+  1. near Baharadari, Pashchim Medinipur · risk 25% · https://maps.google.com/?q=22.2750,87.3750
+  2. near Salua Govt Colony, Pashchim Medinipur · risk 13% · https://maps.google.com/?q=22.2250,87.2750
+  3. near Jhanjianankar, Pashchim Medinipur · risk 24% · https://maps.google.com/?q=22.1750,87.4250
+  4. near Kajlagarh, Purba Medinipur · risk 10% · https://maps.google.com/?q=22.0250,87.4750
+Team 4
+  1. near Barangi, Pashchim Medinipur · risk 23% · https://maps.google.com/?q=21.8250,87.3250
+  2. near Shipur, Purba Medinipur · risk 6% · https://maps.google.com/?q=21.7750,87.4750
+Team 5
+  1. near Bartana, Purba Medinipur · risk 37% · https://maps.google.com/?q=21.8750,87.4750
+  2. near Khejurda, Purba Medinipur · risk 24% · https://maps.google.com/?q=21.8750,87.5750
+  3. near Chandanpur, Purba Medinipur · risk 15% · https://maps.google.com/?q=21.9750,87.5750
+  4. near Khagda, Purba Medinipur · risk 11% · https://maps.google.com/?q=21.7750,87.5750
+
+These 18 stops cover about 23% of today's expected fires.
+
+Next days: tomorrow about 20 detections; day after about 14 detections
+Support first. Enforcement last.
+
+সতর্ক রিস্ক উইন্ডো
+আজ খড় পোড়ানোর ঝুঁকি সবচেয়ে বেশি এখানে: Pashchim Medinipur, Purba Medinipur
+দল 1: Bankura (31%) → Aguiboni (7%) → Pashchim Medinipur (10%) → Kultikri (16%)
+দল 2: Dhalbelun (58%) → Akanda (26%) → Keshrambha (17%) → Tararui (36%)
+দল 3: Baharadari (25%) → Salua Govt Colony (13%) → Jhanjianankar (24%) → Kajlagarh (10%)
+দল 4: Barangi (23%) → Shipur (6%)
+দল 5: Bartana (37%) → Khejurda (24%) → Chandanpur (15%) → Khagda (11%)
+আগে সাহায্য, শাস্তি পরে। কৃষককে যন্ত্র বা ডিকম্পোজারের কথা বলুন।
+
+Satellites miss most fires lit after about 1:30 pm, so real numbers are higher.
